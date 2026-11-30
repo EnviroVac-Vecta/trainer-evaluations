@@ -370,6 +370,8 @@ const COHORT_FORMS = [
   ['Tech III to Jr. Operator', ['operator-training','driver-part-1-pickup-trailer','driver-part-2-vacuum-truck']],
   ['Jr. Operator to Sr. Operator', ['basic-mechanical-troubleshooting','basic-setup-troubleshooting']],
   ['Sr. Operator to Crew Leader', ['hydroblasting-tube-bundle-automation','pump-advance-mechanical']],
+  // Same assessments as Tech I to Tech II / Tech II to Tech III, kept separate because they're used for new hires.
+  ['New Hire Training', ['new-hire-hands-on','new-hire-hazwoper-decontamination']],
 ];
 const LS_COHORT = 'tev-cohort-v1';
 let PICKED_COHORT = lsGet(LS_COHORT) || COHORT_FORMS[0][0];
@@ -677,7 +679,7 @@ const safe = t => pdfText(t).replace(/[\\/:*?"<>|#%&{}~]+/g,'').replace(/\s+/g,'
 function officeFolder(){ return safe($('office').value) || 'No Office'; }
 // Forms that share a title (Driver Equipment Part 1 and Part 2) get their part in the name,
 // so the second one doesn't save over the first in SharePoint.
-function formName(){ const part=(FORM.subtitle||'').match(/^\s*part\s*\d+/i); return FORM.title+(part?' '+part[0].trim():''); }
+function formName(){ const part=(FORM.subtitle||'').match(/^\s*part\s*\d+/i); const nh=/^new-hire-/.test(FORM.id)&&!/new hire/i.test(FORM.title)?'New Hire ':''; return nh+FORM.title+(part?' '+part[0].trim():''); }
 function fileName(){ return safe([$('employee').value, formName(), officeFolder(), $('date').value||todayISO()].join(' - ')).slice(0,180)+'.pdf'; }
 
 /* ---------- needs list (for email + log) ---------- */

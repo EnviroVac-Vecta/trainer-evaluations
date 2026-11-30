@@ -2260,6 +2260,633 @@
         "Date"
       ],
       "notes": "Title is printed on two lines ('Technician II → Technician III' / 'Skill Assessment') and is joined here. Header fields (Employee/Office/Trainer/Evaluation Date) are printed ABOVE the title. An extra intro line precedes the instructions: 'The topics included are: LOTO, PPE, Vacuuming, Confined Space, Hydroblasting, and Safety.' Items use bullets (•) with hollow-bullet (o) sub-items and one third level (▪) instead of letters, even though the instruction refers to (a, b, c, …). Each topic is its own table row with its own Rating/Needs/Comments cells. No section heading paragraphs; the section title is the second column header. Sign-off has only Trainer, Employee, Date. Under 'Basic Set Up of Vac Job', the line 'understanding the uses of different types of vacuum hose' has no bullet but sits at sub-bullet indent; kept as its own sub-item. Kept verbatim: 'Flangless' (likely 'Flangeless'); 'O' bullet markers normalized to 'o'."
+    },
+    {
+      "id": "new-hire-hands-on",
+      "title": "New Hire Hands On Assessment",
+      "subtitle": null,
+      "version": "v1.2026",
+      "source_file": "33cea8f3-Tech_I_to_Tech_II_Skill_Set_Assessment_v1.2026_EV_1.docx",
+      "footer_title": "New Hire Hands On Assessment",
+      "instructions": "Please rate the Overall skill using 1-5 (1 Low and 5 High). Under the Needs column, please indicate any sub skill that needs further development (a, b, c, …). Then provide any comments you feel necessary.",
+      "header_fields": [],
+      "scale": {
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "low": "Low",
+        "high": "High"
+      },
+      "sections": [
+        {
+          "title": "JHSA Knowledge",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "What is a JHSA",
+              "subitems": [
+                "Why",
+                "When",
+                "Who",
+                "How",
+                "Where"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "LOTO Knowledge",
+          "kind": "rated",
+          "layout": "row-per-topic",
+          "items": [
+            {
+              "text": "Proper lock and Tag",
+              "subitems": [
+                "How to fill out a tag",
+                "Group lockout in lockout room",
+                "Group lockout on satellite box",
+                "Lockout with a Hasp/Christmas tree"
+              ]
+            },
+            {
+              "text": "Make sure there is no stored energy",
+              "subitems": [
+                "What is stored energy",
+                "Types of stored energy",
+                "Mechanical, electrical, hydraulic, pneumatic, thermal, chemical, gravitational, potential, fluid/steam"
+              ]
+            },
+            {
+              "text": "Continuous lockout",
+              "subitems": [
+                "When",
+                "Why"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Confined Space Knowledge",
+          "kind": "rated",
+          "layout": "row-per-topic",
+          "items": [
+            {
+              "text": "Confined Space",
+              "subitems": [
+                "Large enough for an employee to make entry",
+                "Limited entries or exits",
+                "Not for continuous occupancy"
+              ]
+            },
+            {
+              "text": "Permit required Confined Space",
+              "subitems": [
+                "Confined Space Permit",
+                "Physical Hazards",
+                "Atmospheric Hazards"
+              ]
+            },
+            {
+              "text": "Air Monitors",
+              "subitems": [
+                "Different Types",
+                "How to read monitor",
+                "Calibration and Bump Test",
+                "Proper Use",
+                "Continuous monitoring"
+              ]
+            },
+            {
+              "text": "Entering Confined Space",
+              "subitems": [
+                "What",
+                "When",
+                "How",
+                "Who"
+              ]
+            },
+            {
+              "text": "Roles and Responsibilities",
+              "subitems": [
+                "Entrant",
+                "Attendant/Hole Watch",
+                "Supervisor",
+                "Emergency Rescue"
+              ]
+            },
+            {
+              "text": "Rescue Equipment",
+              "subitems": [
+                "Harness",
+                "Lifeline",
+                "Tripod"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "General Skill Knowledge",
+          "kind": "rated",
+          "layout": "row-per-topic",
+          "items": [
+            {
+              "text": "Rolling and Hanging Hoses",
+              "subitems": [
+                "How to roll hoses",
+                "How to hang hoses"
+              ]
+            },
+            {
+              "text": "Different Types of Hoses",
+              "subitems": [
+                "Chicago",
+                "Fire",
+                "Blast",
+                "Lance",
+                "Pressure Washer"
+              ]
+            },
+            {
+              "text": "Knot Tying",
+              "subitems": [
+                "Slip Knot",
+                "Figure 8",
+                "Clove Hitch"
+              ]
+            },
+            {
+              "text": "Barricading",
+              "subitems": [
+                "Caution tape",
+                "Danger tape",
+                "Barricade Tag"
+              ]
+            },
+            {
+              "text": "Whip Checks",
+              "subitems": [
+                "How",
+                "When"
+              ]
+            },
+            {
+              "text": "Fire Extinguisher",
+              "subitems": [
+                "P.A.S.S",
+                "Inspection"
+              ]
+            },
+            {
+              "text": "Stop Work Authority",
+              "subitems": [
+                "When",
+                "How",
+                "Who"
+              ]
+            },
+            {
+              "text": "Tying off Hoses on elevated jobs",
+              "subitems": [
+                "When",
+                "Why",
+                "Where",
+                "How"
+              ]
+            },
+            {
+              "text": "Fall Protection",
+              "subitems": [
+                "When (4ft)",
+                "Fall Arrest (A. Anchorage point B. Body Harness C. Connecting Components D. Descend & Rescue)",
+                "Fall Restraint"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hydroblasting",
+          "kind": "rated",
+          "layout": "row-per-topic",
+          "items": [
+            {
+              "text": "Parts of the Pump",
+              "subitems": [
+                "Water Tank",
+                "Piston Box",
+                "Piston Lubricating Tubes",
+                "Pressure Gauge",
+                "By-Pass Valve",
+                "Belt Box",
+                "Fuel Tank",
+                "Gear Shifter",
+                "Control Panel",
+                "Exhaust",
+                "Radiator Fan",
+                "Wheel Chocks"
+              ]
+            },
+            {
+              "text": "Basic Trailer Hook-up",
+              "subitems": [
+                "Trailer Jack",
+                "Safety chains",
+                "Ball Housing",
+                "Ball Lock",
+                "Trailer Light Pigtail",
+                "Trailer Hitch",
+                "Trailer Ball",
+                "Hitch Safety Pin",
+                "Emergency Brake Cable"
+              ]
+            },
+            {
+              "text": "Hose Connections",
+              "subitems": [
+                "Quick Connect",
+                "Thread",
+                "Teflon",
+                "Anti-seize"
+              ]
+            },
+            {
+              "text": "Different Size Blast Pumps",
+              "subitems": [
+                "10k",
+                "20k",
+                "40k"
+              ]
+            },
+            {
+              "text": "Rupture Disk",
+              "subitems": [
+                "How to do the math to get the proper rating (120%)",
+                "How to check the rupture disc"
+              ]
+            },
+            {
+              "text": "Flushing the Lines",
+              "subitems": [
+                "What",
+                "When",
+                "Why",
+                "How"
+              ]
+            },
+            {
+              "text": "Blasting Safety Devices",
+              "subitems": [
+                "Anti Withdrawal Device",
+                "Anti Reversal/Stinger",
+                "Whip Checks",
+                "Hose Shroud"
+              ]
+            },
+            {
+              "text": "Basic PPE for Blasting",
+              "subitems": [
+                "Hard Hat",
+                "Safety Glasses",
+                "Face Shield and Bracket",
+                "Hearing Protection",
+                "Hand Protection",
+                "Body Protection",
+                "Blast Boots"
+              ]
+            },
+            {
+              "text": "Blasting Stance/Techniques",
+              "subitems": [
+                "How to properly stand when shot gunning",
+                "What Techniques to use",
+                "What are the common blasting hand signals"
+              ]
+            },
+            {
+              "text": "Shot Gun",
+              "subitems": [
+                "Nozzles",
+                "Barrel (min. 48in/min. 66in)",
+                "Dump Valve",
+                "Trigger",
+                "Safety Switch",
+                "Shoulder Stock"
+              ]
+            },
+            {
+              "text": "Lancing/Line Moling",
+              "subitems": [
+                "Lance Hoses",
+                "Nozzles",
+                "Foot Pedal",
+                "Lancing Techniques"
+              ]
+            },
+            {
+              "text": "Automation",
+              "subitems": [
+                "What is automation",
+                "Why is automation safer than manual blasting",
+                "Multi-Directional Hydroblasting Heads (3D tools)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vacuuming",
+          "kind": "rated",
+          "layout": "row-per-topic",
+          "items": [
+            {
+              "text": "Vacuum Trucks",
+              "subitems": [
+                "Combo Truck/Sewer",
+                "Liquid",
+                "Air Mover"
+              ]
+            },
+            {
+              "text": "Basic Parts of an Air Mover",
+              "subitems": [
+                "Pig Tail",
+                "Debris Tank",
+                "Separator",
+                "Cyclone",
+                "Bag House",
+                "Control Panel",
+                "Silencer"
+              ]
+            },
+            {
+              "text": "Grounding and Bonding",
+              "subitems": [
+                "Continuous continuity",
+                "Reading multi meter"
+              ]
+            },
+            {
+              "text": "Vacuum Hoses/Pipes",
+              "subitems": [
+                "Flex",
+                "Smooth Bore",
+                "Hard Piping"
+              ]
+            },
+            {
+              "text": "Basic PPE for Vacuuming",
+              "subitems": [
+                "Hard Hat",
+                "Hearing Protection",
+                "Safety Glasses",
+                "Hand Protection",
+                "Body Protection",
+                "Foot Protection"
+              ]
+            },
+            {
+              "text": "Safety T/Vacuum Breaker",
+              "subitems": [
+                "Why",
+                "When",
+                "Where",
+                "Male End",
+                "Female End",
+                "Plunger",
+                "Hose coupling/reducer"
+              ]
+            },
+            {
+              "text": "Taping and Connecting Hoses",
+              "subitems": [
+                "When/How to tape flex",
+                "When/How to use clamps"
+              ]
+            },
+            {
+              "text": "Deconning Vacuum Truck",
+              "subitems": [
+                "Cleaning debris tank and door",
+                "Cleaning the Shoots",
+                "Cleaning the Cyclone",
+                "Inspecting and cleaning the bags in bag house",
+                "Inspecting top hatches and seals",
+                "Inspecting Deflector plate"
+              ]
+            }
+          ]
+        }
+      ],
+      "example": {
+        "title": "Example",
+        "skill_column_header": "Skill / Sub-Skills",
+        "rating": "5",
+        "items": [
+          {
+            "text": "What is a JHSA",
+            "subitems": [
+              "Why",
+              "When",
+              "Who",
+              "How",
+              "Where"
+            ]
+          }
+        ],
+        "needs": "e",
+        "comments": "Needs more training in HSI"
+      },
+      "signoff_fields": [
+        "Trainer (Print and Sign)",
+        "Employee (Print and Sign)",
+        "Date"
+      ],
+      "notes": "Copy of the Technician I to Technician II Skill Assessment, used for new hire training."
+    },
+    {
+      "id": "new-hire-hazwoper-decontamination",
+      "title": "HAZWOPER Hands-On Skill Assessment",
+      "subtitle": "Decontamination Assessment",
+      "version": "v1.2026",
+      "source_file": "84deb050-HAZWOPER_Decontamination_Assessment_v1.2026_EV_1_1.docx",
+      "footer_title": "HAZWOPER Hands-On Skill Assessment — Decontamination",
+      "instructions": "Please rate the Overall skill using 1-5 (1 Low and 5 High). Under the Needs column, indicate any sub skill that needs further development (a, b, c, …). Then provide any comments you feel necessary.",
+      "header_fields": [
+        "Name",
+        "Office",
+        "Trainer Name",
+        "Date"
+      ],
+      "scale": {
+        "type": "rating",
+        "min": 1,
+        "max": 5,
+        "low": "Low",
+        "high": "High"
+      },
+      "sections": [
+        {
+          "title": "Decontamination Knowledge",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Purpose of Decontamination",
+              "subitems": [
+                "Explain why decontamination is required",
+                "Explain how contaminants spread",
+                "Identify routes of exposure",
+                "Explain consequences of poor decontamination"
+              ]
+            },
+            {
+              "text": "Work Zones",
+              "subitems": [
+                "Identify Exclusion Zone",
+                "Identify Contamination Reduction Zone",
+                "Identify Support Zone",
+                "Explain movement between zones"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Decontamination Line Setup",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Set up Decontamination Corridor",
+              "subitems": [
+                "Deploy tarps and containment",
+                "Establish station sequence",
+                "Set up wash/rinse stations",
+                "Establish waste collection area",
+                "Establish runoff containment"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "PPE Donning and Doffing",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "PPE Inspection",
+              "subitems": [
+                "Inspect suit",
+                "Inspect gloves and boots",
+                "Inspect respirator"
+              ]
+            },
+            {
+              "text": "Proper Donning",
+              "subitems": [
+                "Demonstrate proper donning sequence",
+                "Perform buddy check",
+                "Verify fit and seal"
+              ]
+            },
+            {
+              "text": "Proper Doffing",
+              "subitems": [
+                "Remove outer gloves",
+                "Remove boots",
+                "Remove suit",
+                "Remove respirator at proper station",
+                "Prevent self-contamination"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Decontamination Procedures",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Gross Decontamination",
+              "subitems": [
+                "Remove visible contamination",
+                "Demonstrate brushing",
+                "Demonstrate rinsing",
+                "Demonstrate scrubbing"
+              ]
+            },
+            {
+              "text": "Equipment Decontamination",
+              "subitems": [
+                "Decontaminate hand tools",
+                "Decontaminate hoses/accessories",
+                "Verify cleanliness",
+                "Segregate reusable/disposable equipment"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Waste Handling",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Contaminated Material Management",
+              "subitems": [
+                "Identify contaminated waste",
+                "Segregate PPE",
+                "Package waste properly",
+                "Label waste containers",
+                "Maintain contamination control"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Emergency Decontamination",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Emergency Response",
+              "subitems": [
+                "Recognize contamination event",
+                "Direct employee to emergency decon",
+                "Perform rapid PPE removal",
+                "Minimize responder contamination",
+                "Initiate emergency notification",
+                "Explain exposure priorities",
+                "Locate and verify emergency shower/eyewash stations"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Practical Demonstration",
+          "kind": "rated",
+          "layout": "single-cell",
+          "items": [
+            {
+              "text": "Employee Demonstrates Ability To:",
+              "subitems": [
+                "Set up complete decontamination corridor",
+                "Properly don PPE",
+                "Complete decon station sequence",
+                "Remove contamination from PPE",
+                "Properly doff PPE",
+                "Decontaminate equipment",
+                "Dispose of contaminated waste",
+                "Conduct emergency decon scenario"
+              ]
+            }
+          ]
+        }
+      ],
+      "signoff_fields": [
+        "Trainer (Print and Sign)",
+        "Employee (Print and Sign)",
+        "Date"
+      ],
+      "notes": "Copy of the HAZWOPER Decontamination Assessment, used for new hire training."
     }
   ],
   "conventions": {
