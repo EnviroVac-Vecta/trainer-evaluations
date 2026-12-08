@@ -1208,7 +1208,9 @@
   "Operator Training",
   "Tech I to Tech II Skill Assessment",
   "Tech II to Tech III Post Test Assessment",
-  "Tech II to Tech III Skill Assessment"
+  "Tech II to Tech III Skill Assessment",
+  "24 or 40 Hour Hazwoper CBT",
+  "HAZWOPER Decontamination Hands On"
  ],
  "requiredByCohort": {
   "Sr. Operator to Crew Leader": [
@@ -1220,6 +1222,7 @@
    "Basic Set Up, Troubleshooting and Equipment",
    "CDL",
    "Defensive Driving - EnviroVac",
+   "DiSC Profile",
    "Driver Equipment Training",
    "Envirovac Hands On Training",
    "Lancing Automation Training",
@@ -1228,7 +1231,9 @@
    "Operator Training",
    "Tech I to Tech II Skill Assessment",
    "Tech II to Tech III Post Test Assessment",
-   "Tech II to Tech III Skill Assessment"
+   "Tech II to Tech III Skill Assessment",
+   "24 or 40 Hour Hazwoper CBT",
+   "HAZWOPER Decontamination Hands On"
   ],
   "Tech III to Jr. Operator": [
    "24 or 40 Hour Hazwoper with Hands On",
@@ -1240,7 +1245,9 @@
    "Operator Training",
    "Tech I to Tech II Skill Assessment",
    "Tech II to Tech III Post Test Assessment",
-   "Tech II to Tech III Skill Assessment"
+   "Tech II to Tech III Skill Assessment",
+   "24 or 40 Hour Hazwoper CBT",
+   "HAZWOPER Decontamination Hands On"
   ],
   "Crew Leader to Supervisor": [
    "24 or 40 Hour Hazwoper with Hands On",
@@ -1262,7 +1269,9 @@
    "Operator Training",
    "Tech I to Tech II Skill Assessment",
    "Tech II to Tech III Post Test Assessment",
-   "Tech II to Tech III Skill Assessment"
+   "Tech II to Tech III Skill Assessment",
+   "24 or 40 Hour Hazwoper CBT",
+   "HAZWOPER Decontamination Hands On"
   ],
   "Tech II to Tech III": [
    "24 or 40 Hour Hazwoper with Hands On",
@@ -1272,10 +1281,11 @@
    "Envirovac Hands On Training",
    "Tech I to Tech II Skill Assessment",
    "Tech II to Tech III Post Test Assessment",
-   "Tech II to Tech III Skill Assessment"
+   "Tech II to Tech III Skill Assessment",
+   "24 or 40 Hour Hazwoper CBT",
+   "HAZWOPER Decontamination Hands On"
   ],
   "Jr. Operator to Sr. Operator": [
-   "24 or 40 Hour Hazwoper with Hands On",
    "Advance Blasting Classroom Training or HASC WJTA Online",
    "Advance Blasting Hands On or WJTA Hands On Training",
    "Basic Mechanical Troubleshooting",
@@ -1287,7 +1297,9 @@
    "Operator Training",
    "Tech I to Tech II Skill Assessment",
    "Tech II to Tech III Post Test Assessment",
-   "Tech II to Tech III Skill Assessment"
+   "Tech II to Tech III Skill Assessment",
+   "24 or 40 Hour Hazwoper CBT",
+   "HAZWOPER Decontamination Hands On"
   ],
   "Tech I to Tech II": [
    "Advance Blasting Classroom Training or HASC WJTA Online",
@@ -1347,7 +1359,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "05/31/25",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -1355,7 +1367,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "02/23/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "02/23/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -1366,7 +1378,9 @@
     "Operator Training": "02/23/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "07/31/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "05/31/25",
+    "HAZWOPER Decontamination Hands On": "05/31/25"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -1388,7 +1402,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1407,7 +1421,9 @@
     "Operator Training": "02/11/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "08/07/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1429,7 +1445,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "08/24/26",
@@ -1437,7 +1453,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "08/24/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "08/18/26",
-    "DiSC Profile": "Incomplete",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "08/24/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -1448,7 +1464,9 @@
     "Operator Training": "08/24/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -1468,7 +1486,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "08/09/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1487,7 +1505,9 @@
     "Operator Training": "02/13/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "03/01/26",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "08/09/26",
+    "HAZWOPER Decontamination Hands On": "07/31/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1550,7 +1570,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1569,7 +1589,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "06/17/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1609,7 +1631,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/22/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1628,7 +1650,9 @@
     "Operator Training": "01/30/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "05/15/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "07/22/26",
+    "HAZWOPER Decontamination Hands On": "06/19/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1650,7 +1674,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "12/07/20",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1669,7 +1693,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/26/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "12/07/20",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1691,7 +1717,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -1710,7 +1736,9 @@
     "Operator Training": "04/07/26",
     "Tech I to Tech II Skill Assessment": "01/22/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1732,7 +1760,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1751,7 +1779,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1773,7 +1803,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1792,7 +1822,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "08/24/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1814,12 +1846,12 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
-    "Basic Mechanical Troubleshooting": "Incomplete",
-    "Basic Set Up, Troubleshooting and Equipment": "Incomplete",
+    "Basic Mechanical Troubleshooting": "12/04/26",
+    "Basic Set Up, Troubleshooting and Equipment": "12/04/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
     "DiSC Profile": "Incomplete",
@@ -1833,7 +1865,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -1853,7 +1887,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "06/19/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -1861,7 +1895,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "02/09/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/11/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "02/09/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -1872,7 +1906,9 @@
     "Operator Training": "02/09/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "02/20/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "06/19/26",
+    "HAZWOPER Decontamination Hands On": "06/19/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1894,7 +1930,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -1913,7 +1949,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "10/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -1971,7 +2009,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/09/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -1979,7 +2017,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "08/13/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "Incomplete",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "08/13/26",
     "Envirovac Hands On Training": "08/13/26",
     "Lancing Automation Training": "Incomplete",
@@ -1990,7 +2028,9 @@
     "Operator Training": "08/13/26",
     "Tech I to Tech II Skill Assessment": "08/13/26",
     "Tech II to Tech III Post Test Assessment": "08/13/26",
-    "Tech II to Tech III Skill Assessment": "08/13/26"
+    "Tech II to Tech III Skill Assessment": "08/13/26",
+    "24 or 40 Hour Hazwoper CBT": "07/09/26",
+    "HAZWOPER Decontamination Hands On": "06/19/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -2010,7 +2050,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2029,7 +2069,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "10/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2051,7 +2093,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "07/11/23",
     "Advance Blasting Hands On or WJTA Hands On Training": "07/11/23",
     "Advance Mechanics Training": "Incomplete",
@@ -2070,7 +2112,9 @@
     "Operator Training": "03/17/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -2092,7 +2136,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/21/14",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -2100,7 +2144,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "Incomplete",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "02/10/26",
     "Envirovac Hands On Training": "08/25/26",
     "Lancing Automation Training": "Incomplete",
@@ -2111,7 +2155,9 @@
     "Operator Training": "02/10/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "07/21/14",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2133,7 +2179,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "11/02/23",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2152,7 +2198,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "05/19/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "11/02/23",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2234,7 +2282,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2256,7 +2306,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2275,7 +2325,9 @@
     "Operator Training": "02/11/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2297,7 +2349,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2316,7 +2368,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "09/04/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2338,7 +2392,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "09/18/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2357,7 +2411,9 @@
     "Operator Training": "02/24/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "09/07/26",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "09/18/26",
+    "HAZWOPER Decontamination Hands On": "09/04/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2397,7 +2453,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2416,7 +2472,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "03/25/26",
     "Tech II to Tech III Post Test Assessment": "06/22/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2474,7 +2532,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2493,7 +2551,9 @@
     "Operator Training": "03/10/26",
     "Tech I to Tech II Skill Assessment": "03/10/26",
     "Tech II to Tech III Post Test Assessment": "04/24/26",
-    "Tech II to Tech III Skill Assessment": "08/21/26"
+    "Tech II to Tech III Skill Assessment": "08/21/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "08/21/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2574,7 +2634,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2593,7 +2653,9 @@
     "Operator Training": "03/10/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "04/16/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2615,7 +2677,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -2623,7 +2685,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "08/25/26",
     "CDL": "04/15/26",
     "Defensive Driving - EnviroVac": "05/12/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "08/26/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -2634,7 +2696,9 @@
     "Operator Training": "04/15/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -2674,7 +2738,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "07/11/23",
     "Advance Blasting Hands On or WJTA Hands On Training": "07/11/23",
     "Advance Mechanics Training": "N/A",
@@ -2693,7 +2757,9 @@
     "Operator Training": "02/13/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "04/05/26",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "07/17/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2851,7 +2917,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -2870,7 +2936,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "Delinquent",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2892,7 +2960,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2911,7 +2979,9 @@
     "Operator Training": "02/24/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/26/26"
+    "Tech II to Tech III Skill Assessment": "08/26/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "10/02/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2933,7 +3003,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/17/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -2952,7 +3022,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "03/25/26",
     "Tech II to Tech III Post Test Assessment": "07/10/26",
-    "Tech II to Tech III Skill Assessment": "07/10/26"
+    "Tech II to Tech III Skill Assessment": "07/10/26",
+    "24 or 40 Hour Hazwoper CBT": "07/17/26",
+    "HAZWOPER Decontamination Hands On": "07/10/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -2993,7 +3065,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "03/26/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3015,7 +3089,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3034,7 +3108,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "01/30/26",
     "Tech II to Tech III Post Test Assessment": "03/09/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3115,7 +3191,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3134,7 +3210,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "07/06/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3156,7 +3234,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "01/11/11",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3175,7 +3253,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "01/11/11",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3197,7 +3277,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "10/19/24",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3216,7 +3296,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "02/27/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "10/19/24",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3238,7 +3320,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -3246,7 +3328,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "08/13/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "Incomplete",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "08/13/26",
     "Envirovac Hands On Training": "08/13/26",
     "Lancing Automation Training": "Incomplete",
@@ -3257,7 +3339,9 @@
     "Operator Training": "08/13/26",
     "Tech I to Tech II Skill Assessment": "08/13/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/13/26"
+    "Tech II to Tech III Skill Assessment": "08/13/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -3277,7 +3361,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3296,7 +3380,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "04/22/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3318,7 +3404,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3337,7 +3423,9 @@
     "Operator Training": "03/17/26",
     "Tech I to Tech II Skill Assessment": "03/17/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3359,7 +3447,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "08/20/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3378,7 +3466,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "08/20/26",
+    "HAZWOPER Decontamination Hands On": "07/17/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3400,7 +3490,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -3408,7 +3498,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "08/17/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "Incomplete",
     "Envirovac Hands On Training": "08/17/26",
     "Lancing Automation Training": "Incomplete",
@@ -3419,7 +3509,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "08/17/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/17/26"
+    "Tech II to Tech III Skill Assessment": "08/17/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -3441,7 +3533,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "08/01/22",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3460,7 +3552,9 @@
     "Operator Training": "02/10/26",
     "Tech I to Tech II Skill Assessment": "08/26/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/26/26"
+    "Tech II to Tech III Skill Assessment": "08/26/26",
+    "24 or 40 Hour Hazwoper CBT": "08/01/22",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3482,7 +3576,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3501,7 +3595,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "05/18/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3523,15 +3619,15 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "10/30/23",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
     "Basic Mechanical Troubleshooting": "08/24/26",
     "Basic Set Up, Troubleshooting and Equipment": "01/30/26",
-    "CDL": "Incomplete",
+    "CDL": "08/26/26",
     "Defensive Driving - EnviroVac": "08/26/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "08/26/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -3542,7 +3638,9 @@
     "Operator Training": "01/30/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "10/30/23",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -3564,15 +3662,15 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "10/19/24",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "07/11/23",
     "Advance Blasting Hands On or WJTA Hands On Training": "07/11/23",
     "Advance Mechanics Training": "Incomplete",
     "Basic Mechanical Troubleshooting": "08/17/26",
     "Basic Set Up, Troubleshooting and Equipment": "01/30/26",
-    "CDL": "Incomplete",
+    "CDL": "08/26/26",
     "Defensive Driving - EnviroVac": "08/26/26",
-    "DiSC Profile": "Incomplete",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "08/26/26",
     "Envirovac Hands On Training": "08/17/26",
     "Lancing Automation Training": "Incomplete",
@@ -3583,7 +3681,9 @@
     "Operator Training": "01/30/26",
     "Tech I to Tech II Skill Assessment": "08/17/26",
     "Tech II to Tech III Post Test Assessment": "03/29/26",
-    "Tech II to Tech III Skill Assessment": "08/17/26"
+    "Tech II to Tech III Skill Assessment": "08/17/26",
+    "24 or 40 Hour Hazwoper CBT": "10/19/24",
+    "HAZWOPER Decontamination Hands On": "10/30/23"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -3605,7 +3705,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -3624,7 +3724,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "05/17/26",
-    "Tech II to Tech III Skill Assessment": "08/25/26"
+    "Tech II to Tech III Skill Assessment": "08/25/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "07/31/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Apr 2026",
@@ -3646,7 +3748,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "08/21/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "08/24/26",
@@ -3665,7 +3767,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "08/17/26",
     "Tech II to Tech III Post Test Assessment": "08/11/26",
-    "Tech II to Tech III Skill Assessment": "08/17/26"
+    "Tech II to Tech III Skill Assessment": "08/17/26",
+    "24 or 40 Hour Hazwoper CBT": "08/21/26",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
@@ -3685,7 +3789,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -3693,7 +3797,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "06/16/26",
     "CDL": "06/23/26",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "06/16/26",
     "Envirovac Hands On Training": "02/09/26",
     "Lancing Automation Training": "Incomplete",
@@ -3704,7 +3808,9 @@
     "Operator Training": "06/16/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Dec 2026",
@@ -3745,7 +3851,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "06/18/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -3767,7 +3875,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -3775,7 +3883,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "07/27/26",
     "CDL": "07/28/26",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "08/26/26",
     "Envirovac Hands On Training": "08/25/26",
     "Lancing Automation Training": "Incomplete",
@@ -3786,7 +3894,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/26/26"
+    "Tech II to Tech III Skill Assessment": "08/26/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Dec 2026",
@@ -3827,7 +3937,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/03/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -3849,7 +3961,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -3868,7 +3980,9 @@
     "Operator Training": "06/16/26",
     "Tech I to Tech II Skill Assessment": "06/16/26",
     "Tech II to Tech III Post Test Assessment": "11/17/26",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Dec 2026",
@@ -3986,7 +4100,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "07/08/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4008,7 +4124,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "10/30/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4027,7 +4143,9 @@
     "Operator Training": "07/30/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "06/20/26",
-    "Tech II to Tech III Skill Assessment": "10/27/26"
+    "Tech II to Tech III Skill Assessment": "10/27/26",
+    "24 or 40 Hour Hazwoper CBT": "10/30/26",
+    "HAZWOPER Decontamination Hands On": "10/27/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4088,7 +4206,7 @@
    "notRecommended": true,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/17/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4107,7 +4225,9 @@
     "Operator Training": "07/09/26",
     "Tech I to Tech II Skill Assessment": "07/09/26",
     "Tech II to Tech III Post Test Assessment": "08/27/26",
-    "Tech II to Tech III Skill Assessment": "07/09/26"
+    "Tech II to Tech III Skill Assessment": "07/09/26",
+    "24 or 40 Hour Hazwoper CBT": "07/17/26",
+    "HAZWOPER Decontamination Hands On": "07/10/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4129,7 +4249,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "08/05/26",
@@ -4148,7 +4268,9 @@
     "Operator Training": "08/24/26",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "05/21/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Apr 2027",
@@ -4170,7 +4292,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "09/06/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4189,7 +4311,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "07/08/26",
     "Tech II to Tech III Post Test Assessment": "05/14/26",
-    "Tech II to Tech III Skill Assessment": "07/08/26"
+    "Tech II to Tech III Skill Assessment": "07/08/26",
+    "24 or 40 Hour Hazwoper CBT": "09/06/26",
+    "HAZWOPER Decontamination Hands On": "07/31/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4230,7 +4354,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/03/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4252,7 +4378,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4271,7 +4397,9 @@
     "Operator Training": "07/14/26",
     "Tech I to Tech II Skill Assessment": "07/14/26",
     "Tech II to Tech III Post Test Assessment": "07/14/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4293,7 +4421,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -4312,7 +4440,9 @@
     "Operator Training": "08/24/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "10/02/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "08/07/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Apr 2027",
@@ -4334,7 +4464,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "11/17/23",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "08/24/26",
@@ -4342,7 +4472,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "06/16/26",
     "CDL": "06/16/26",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "06/16/26",
     "Envirovac Hands On Training": "08/24/26",
     "Lancing Automation Training": "Incomplete",
@@ -4353,7 +4483,9 @@
     "Operator Training": "06/16/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "08/22/26",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "11/17/23",
+    "HAZWOPER Decontamination Hands On": "10/29/24"
    },
    "inHSIReport": true,
    "period": "May 2026 - Dec 2026",
@@ -4375,7 +4507,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/16/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4394,7 +4526,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/25/26",
     "Tech II to Tech III Post Test Assessment": "08/25/26",
-    "Tech II to Tech III Skill Assessment": "06/12/26"
+    "Tech II to Tech III Skill Assessment": "06/12/26",
+    "24 or 40 Hour Hazwoper CBT": "07/16/26",
+    "HAZWOPER Decontamination Hands On": "07/10/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4416,7 +4550,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "08/24/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4435,7 +4569,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/10/26",
     "Tech II to Tech III Post Test Assessment": "Delinquent",
-    "Tech II to Tech III Skill Assessment": "08/10/26"
+    "Tech II to Tech III Skill Assessment": "08/10/26",
+    "24 or 40 Hour Hazwoper CBT": "08/24/26",
+    "HAZWOPER Decontamination Hands On": "08/21/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4457,7 +4593,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "07/11/23",
     "Advance Blasting Hands On or WJTA Hands On Training": "07/11/23",
     "Advance Mechanics Training": "N/A",
@@ -4476,7 +4612,9 @@
     "Operator Training": "03/18/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "07/06/26",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4535,7 +4673,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "07/23/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4573,7 +4713,7 @@
    "notRecommended": true,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4592,7 +4732,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "07/31/26",
-    "Tech II to Tech III Skill Assessment": "07/30/26"
+    "Tech II to Tech III Skill Assessment": "07/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "10/27/26"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4614,7 +4756,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -4633,7 +4775,9 @@
     "Operator Training": "07/15/26",
     "Tech I to Tech II Skill Assessment": "08/24/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "08/24/26"
+    "Tech II to Tech III Skill Assessment": "08/24/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Apr 2027",
@@ -4655,7 +4799,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Delinquent",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Delinquent",
     "Advance Blasting Hands On or WJTA Hands On Training": "Delinquent",
     "Advance Mechanics Training": "N/A",
@@ -4674,7 +4818,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "07/16/26",
     "Tech II to Tech III Post Test Assessment": "08/30/26",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Delinquent",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4755,7 +4901,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "08/03/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
@@ -4777,7 +4925,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -4796,7 +4944,9 @@
     "Operator Training": "09/29/26",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "10/27/26",
-    "Tech II to Tech III Skill Assessment": "09/29/26"
+    "Tech II to Tech III Skill Assessment": "09/29/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -4818,7 +4968,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -4837,7 +4987,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "01/24/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -4876,7 +5028,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "03/06/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -4917,7 +5071,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "10/15/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -4939,7 +5095,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -4958,7 +5114,9 @@
     "Operator Training": "09/30/26",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "09/14/26",
-    "Tech II to Tech III Skill Assessment": "09/30/26"
+    "Tech II to Tech III Skill Assessment": "09/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -4999,7 +5157,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "03/06/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5021,7 +5181,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5040,7 +5200,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "10/30/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5076,7 +5238,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5095,7 +5257,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "10/01/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5135,7 +5299,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5154,7 +5318,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/29/26"
+    "Tech II to Tech III Skill Assessment": "09/29/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "10/02/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5176,7 +5342,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "05/31/25",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -5184,7 +5350,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "10/06/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "Incomplete",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "Incomplete",
     "Envirovac Hands On Training": "10/06/26",
     "Lancing Automation Training": "Incomplete",
@@ -5195,7 +5361,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "10/06/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "10/06/26"
+    "Tech II to Tech III Skill Assessment": "10/06/26",
+    "24 or 40 Hour Hazwoper CBT": "05/31/25",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5217,7 +5385,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "10/29/23",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5236,7 +5404,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "09/22/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/22/26"
+    "Tech II to Tech III Skill Assessment": "09/22/26",
+    "24 or 40 Hour Hazwoper CBT": "10/29/23",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5258,10 +5428,10 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
-    "Advance Mechanics Training": "Incomplete",
+    "Advance Mechanics Training": "12/03/26",
     "Basic Mechanical Troubleshooting": "10/01/26",
     "Basic Set Up, Troubleshooting and Equipment": "10/13/26",
     "CDL": "Incomplete",
@@ -5277,7 +5447,9 @@
     "Operator Training": "10/13/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5299,7 +5471,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "03/24/08",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -5307,7 +5479,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "10/15/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "Incomplete",
+    "DiSC Profile": "11/23/26",
     "Driver Equipment Training": "10/15/26",
     "Envirovac Hands On Training": "02/09/26",
     "Lancing Automation Training": "Incomplete",
@@ -5318,7 +5490,9 @@
     "Operator Training": "10/15/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "03/24/08",
+    "HAZWOPER Decontamination Hands On": "03/24/08"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5340,7 +5514,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "10/15/26",
@@ -5359,7 +5533,9 @@
     "Operator Training": "10/15/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5381,7 +5557,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5400,7 +5576,9 @@
     "Operator Training": "09/30/26",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/30/26"
+    "Tech II to Tech III Skill Assessment": "09/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5422,7 +5600,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5441,7 +5619,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "10/30/26",
-    "Tech II to Tech III Skill Assessment": "09/30/26"
+    "Tech II to Tech III Skill Assessment": "09/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5502,7 +5682,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5521,7 +5701,9 @@
     "Operator Training": "10/16/26",
     "Tech I to Tech II Skill Assessment": "09/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "10/02/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5543,7 +5725,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5562,7 +5744,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/30/26"
+    "Tech II to Tech III Skill Assessment": "09/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5584,7 +5768,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5603,7 +5787,9 @@
     "Operator Training": "09/29/26",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/29/26"
+    "Tech II to Tech III Skill Assessment": "09/29/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5625,7 +5811,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5644,7 +5830,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5666,7 +5854,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5685,7 +5873,9 @@
     "Operator Training": "10/15/26",
     "Tech I to Tech II Skill Assessment": "10/15/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "10/15/26"
+    "Tech II to Tech III Skill Assessment": "10/15/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "10/02/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5723,7 +5913,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "12/13/16",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "09/09/26",
@@ -5742,7 +5932,9 @@
     "Operator Training": "09/09/26",
     "Tech I to Tech II Skill Assessment": "09/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/09/26"
+    "Tech II to Tech III Skill Assessment": "09/09/26",
+    "24 or 40 Hour Hazwoper CBT": "12/13/16",
+    "HAZWOPER Decontamination Hands On": "10/13/16"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5764,7 +5956,7 @@
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "09/09/26",
@@ -5783,7 +5975,9 @@
     "Operator Training": "09/09/26",
     "Tech I to Tech II Skill Assessment": "09/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/09/26"
+    "Tech II to Tech III Skill Assessment": "09/09/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5844,7 +6038,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "05/31/25",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5863,7 +6057,9 @@
     "Operator Training": "09/17/26",
     "Tech I to Tech II Skill Assessment": "09/17/26",
     "Tech II to Tech III Post Test Assessment": "11/05/26",
-    "Tech II to Tech III Skill Assessment": "09/17/26"
+    "Tech II to Tech III Skill Assessment": "09/17/26",
+    "24 or 40 Hour Hazwoper CBT": "05/31/25",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5885,7 +6081,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -5904,7 +6100,9 @@
     "Operator Training": "09/30/26",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/30/26"
+    "Tech II to Tech III Skill Assessment": "09/30/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -5942,7 +6140,7 @@
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "Incomplete",
@@ -5950,7 +6148,7 @@
     "Basic Set Up, Troubleshooting and Equipment": "10/01/26",
     "CDL": "Incomplete",
     "Defensive Driving - EnviroVac": "02/10/26",
-    "DiSC Profile": "N/A",
+    "DiSC Profile": "Incomplete",
     "Driver Equipment Training": "10/29/26",
     "Envirovac Hands On Training": "02/09/26",
     "Lancing Automation Training": "Incomplete",
@@ -5961,7 +6159,9 @@
     "Operator Training": "10/06/26",
     "Tech I to Tech II Skill Assessment": "02/09/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "Delinquent"
+    "Tech II to Tech III Skill Assessment": "Delinquent",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
@@ -5983,7 +6183,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -6002,7 +6202,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/29/26"
+    "Tech II to Tech III Skill Assessment": "09/29/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -6024,7 +6226,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "07/14/26",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -6043,7 +6245,9 @@
     "Operator Training": "Incomplete",
     "Tech I to Tech II Skill Assessment": "09/17/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/17/26"
+    "Tech II to Tech III Skill Assessment": "09/17/26",
+    "24 or 40 Hour Hazwoper CBT": "07/14/26",
+    "HAZWOPER Decontamination Hands On": "06/19/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -6104,7 +6308,7 @@
    "notRecommended": false,
    "cohort": "Jr. Operator to Sr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -6123,7 +6327,9 @@
     "Operator Training": "10/29/26",
     "Tech I to Tech II Skill Assessment": "09/30/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "10/02/26"
+    "Tech II to Tech III Skill Assessment": "10/02/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "10/02/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -6161,7 +6367,7 @@
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -6180,7 +6386,9 @@
     "Operator Training": "09/11/26",
     "Tech I to Tech II Skill Assessment": "09/11/26",
     "Tech II to Tech III Post Test Assessment": "09/24/26",
-    "Tech II to Tech III Skill Assessment": "08/14/26"
+    "Tech II to Tech III Skill Assessment": "08/14/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "08/14/26"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -6202,7 +6410,7 @@
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
-    "24 or 40 Hour Hazwoper with Hands On": "Incomplete",
+    "24 or 40 Hour Hazwoper with Hands On": "N/A",
     "Advance Blasting Classroom Training or HASC WJTA Online": "Incomplete",
     "Advance Blasting Hands On or WJTA Hands On Training": "Incomplete",
     "Advance Mechanics Training": "N/A",
@@ -6221,7 +6429,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "09/29/26",
     "Tech II to Tech III Post Test Assessment": "Incomplete",
-    "Tech II to Tech III Skill Assessment": "09/29/26"
+    "Tech II to Tech III Skill Assessment": "09/29/26",
+    "24 or 40 Hour Hazwoper CBT": "Incomplete",
+    "HAZWOPER Decontamination Hands On": "Delinquent"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
@@ -6262,7 +6472,9 @@
     "Operator Training": "N/A",
     "Tech I to Tech II Skill Assessment": "10/06/26",
     "Tech II to Tech III Post Test Assessment": "N/A",
-    "Tech II to Tech III Skill Assessment": "N/A"
+    "Tech II to Tech III Skill Assessment": "N/A",
+    "24 or 40 Hour Hazwoper CBT": "N/A",
+    "HAZWOPER Decontamination Hands On": "N/A"
    },
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
