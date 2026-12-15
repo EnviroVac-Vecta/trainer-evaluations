@@ -815,9 +815,11 @@ function periodLabel(p){
 // Two kinds of training: what an employee can finish on their own online, and everything else, which we host or
 // schedule (class, hands-on or evaluation with a trainer). To move a training, add or remove its HSI name here.
 const SELF_WORK = new Set(['24 or 40 Hour Hazwoper CBT','24 or 40 Hour Hazwoper with Hands On','Tech II to Tech III Post Test Assessment','OSHA 30hr']);
+// In neither percentage (still a column, and still in the Complete count).
+const NOT_SPLIT = new Set(['CDL']);
 function splitOf(sts){
   const s={self:{done:0,total:0}, host:{done:0,total:0}};
-  sts.forEach(([t,x])=>{ const g=s[SELF_WORK.has(t)?'self':'host']; g.total++; if(x.k==='c') g.done++; });
+  sts.forEach(([t,x])=>{ if(NOT_SPLIT.has(t)) return; const g=s[SELF_WORK.has(t)?'self':'host']; g.total++; if(x.k==='c') g.done++; });
   return s;
 }
 const pctOf = g => g.total ? g.done/g.total : null;
