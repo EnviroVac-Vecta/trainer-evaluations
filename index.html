@@ -159,6 +159,9 @@ textarea{min-height:70px;resize:vertical}
 .ctable td.sticky,.ctable th.sticky{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line);min-width:210px}
 .ctable td:nth-child(2){min-width:150px}
 .ctable td:nth-child(3){min-width:120px}
+.ctable td:nth-child(4),.ctable td:nth-child(5){min-width:128px}
+.splitbar{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 10px;font-size:14px}
+.splitbar b{font-size:17px}
 .ctable th.sticky{z-index:3}
 .ctable tr.nr td{background:color-mix(in srgb,#e5484d 13%,var(--surface))}
 .ctable tr.gone td{color:var(--muted)}
@@ -809,6 +812,18 @@ function periodLabel(p){
   const f = iso => iso ? new Date(iso+'T12:00').toLocaleDateString('en-US',{month:'short',year:'numeric'}) : '';
   return f(p.start)+' - '+f(p.end);
 }
+// Two kinds of training: what an employee can finish on their own online, and everything else, which we host or
+// schedule (class, hands-on or evaluation with a trainer). To move a training, add or remove its HSI name here.
+const SELF_WORK = new Set(['24 or 40 Hour Hazwoper CBT','24 or 40 Hour Hazwoper with Hands On','Tech II to Tech III Post Test Assessment','OSHA 30hr']);
+function splitOf(sts){
+  const s={self:{done:0,total:0}, host:{done:0,total:0}};
+  sts.forEach(([t,x])=>{ const g=s[SELF_WORK.has(t)?'self':'host']; g.total++; if(x.k==='c') g.done++; });
+  return s;
+}
+const pctOf = g => g.total ? g.done/g.total : null;
+// 100% only when nothing is left
+const pctText = g => g.total ? (g.done===g.total ? 100 : Math.min(99, Math.round(g.done/g.total*100)))+'%' : '—';
+const splitCell = g => g.total ? '<td><div class="prog"><span class="b"><i style="width:'+Math.round(pctOf(g)*100)+'%"></i></span><b>'+pctText(g)+'</b></div><span class="meta">'+g.done+' of '+g.total+'</span></td>' : '<td><span class="meta" title="None required in this training cycle">None required</span></td>';
 function summarize(p){
   const req = required(p), sts = req.map(t=>[t,statusOf(p,t)]);
   const done = sts.filter(x=>x[1].k==='c').length, sub = sts.filter(x=>x[1].k==='s').length;
@@ -873,6 +888,7 @@ function renderCohorts(mode){
       '</div><div class="cbar"><span class="count"><span id="'+mode+'-count"></span>'+(HIST.cohortReportDate?' · HSI training cycle report from '+esc(fmtDate(HIST.cohortReportDate)):' · from the Trainer Tracker import')+'</span><div class="legend">'+
       '<span><i class="st c">date</i> Complete</span><span><i class="st s">Sub</i> Submitted, waiting for HSI</span><span><i class="st i">Inc</i> Incomplete</span><span><i class="st d">Delinq</i> Delinquent</span><span><i class="st u">?</i> Not in HSI report</span>'+
       '<span><i class="st" style="background:color-mix(in srgb,#e5484d 18%,var(--surface))">&nbsp;&nbsp;&nbsp;</i> Not recommended for promotion</span></div></div>'+
+      '<div class="splitbar" id="'+mode+'-split"></div>'+
       '<div class="tablewrap" style="max-height:72vh;overflow:auto"><table class="ctable"><thead></thead><tbody></tbody></table></div>';
     $(mode+'-q').addEventListener('input',e=>{ st.q=e.target.value; drawCohortTable(mode); });
     ['cohort','period','show'].forEach(k=>$(mode+'-'+k).addEventListener('change',e=>{ st[k]=e.target.value; drawCohortTable(mode); }));
@@ -897,6 +913,7 @@ function drawCohortTable(mode){
   let rows = cohortPeople(mode).map(p=>{ const r=Object.assign({p},summarize(p));
     if(pickT){ r.sts=r.sts.filter(x=>pickT.has(x[0])); r.req=r.req.filter(t=>pickT.has(t));
       r.done=r.sts.filter(x=>x[1].k==='c').length; r.sub=r.sts.filter(x=>x[1].k==='s').length; r.total=r.req.length; r.pct=r.total? r.done/r.total : 0; }
+    r.split=splitOf(r.sts);
     return r; }).filter(r=>{
     const p=r.p;
     if(pickT && !r.total) return false;
@@ -914,28 +931,32 @@ function drawCohortTable(mode){
     return true;
   });
   const desc = st.sort.startsWith('-'), key = st.sort.replace('-','');
-  const val = r => key==='progress'? r.pct : key==='office'? r.p.office : key==='cohort'? r.p.cohort+' '+r.p.start : r.p.name.toLowerCase();
+  const val = r => key==='progress'? r.pct : key==='self'||key==='host'? (pctOf(r.split[key]) ?? 2) : key==='office'? r.p.office : key==='cohort'? r.p.cohort+' '+r.p.start : r.p.name.toLowerCase();
   rows.sort((a,b)=>{ const x=val(a), y=val(b); const c = typeof x==='number'? x-y : String(x).localeCompare(String(y)); return (desc?-c:c) || a.p.name.localeCompare(b.p.name); });
   const cols = HIST.trainings.filter(t=>rows.some(r=>r.req.includes(t)));
   const arr = k => st.sort===k?' ↑':st.sort==='-'+k?' ↓':'';
   el.querySelector('thead').innerHTML = '<tr><th class="sticky"><button data-sort="name">Employee'+arr('name')+'</button></th><th><button data-sort="cohort">Training Cycle'+arr('cohort')+'</button></th><th><button data-sort="progress">Complete'+arr('progress')+'</button></th>'+
+    '<th title="Online, on their own: HAZWOPER CBT, Tech II to Tech III Post Test, OSHA 30"><button data-sort="self">Self Work'+arr('self')+'</button></th><th title="We host or schedule it: classes, hands-on and evaluations with a trainer"><button data-sort="host">Host / Schedule'+arr('host')+'</button></th>'+
     cols.map(t=>'<th class="tc" title="'+esc(t)+'">'+esc(SHORT[t]||t)+'</th>').join('')+'</tr>';
   const body = rows.map(r=>{
     const p=r.p, k=p.id||p.name, open=st.open.has(k);
     const tags = (p.notRecommended?'<span class="tag2 nr">Not recommended</span>':'')+(!p.employed?'<span class="tag2">No longer employed</span>':'')+(p.employed && !p.inHSIReport?'<span class="tag2">Not in HSI report</span>':'')+(commentsOf(p).length?'<span class="tag2">'+commentsOf(p).length+' comment'+(commentsOf(p).length===1?'':'s')+'</span>':'');
     let h = '<tr class="'+(p.notRecommended?'nr ':'')+(!p.employed?'gone':'')+'"><td class="sticky"><button type="button" class="who2" data-open="'+esc(k)+'" aria-expanded="'+open+'">'+esc(p.name)+'</button><span class="meta">'+esc([p.office,p.jobTitle].filter(Boolean).join(' · '))+'</span>'+tags+'</td>'+
       '<td>'+esc(p.cohort||'—')+'<span class="meta">'+esc(periodLabel(p))+'</span></td>'+
-      '<td><div class="prog"><span class="b"><i style="width:'+Math.round(r.pct*100)+'%"></i></span><b>'+r.done+'/'+r.total+'</b></div>'+(r.sub?'<span class="meta">'+r.sub+' submitted</span>':'')+'</td>'+
+      '<td><div class="prog"><span class="b"><i style="width:'+Math.round(r.pct*100)+'%"></i></span><b>'+r.done+'/'+r.total+'</b></div>'+(r.sub?'<span class="meta">'+r.sub+' submitted</span>':'')+'</td>'+splitCell(r.split.self)+splitCell(r.split.host)+
       cols.map(t=>{ if(!r.req.includes(t)) return '<td><span class="st n">·</span></td>'; const s=statusOf(p,t), dim = st.stat.size && !st.stat.has(statGroup(s.k)); return '<td'+(dim?' style="opacity:.3"':'')+'><span class="st '+s.k+'" title="'+esc((SHORT[t]||t)+': '+s.text)+'">'+esc(s.k==='c'? s.label.replace(/\/\d{2,4}$/,'') : s.label)+'</span></td>'; }).join('')+'</tr>';
     if(open){
       const done=r.sts.filter(x=>x[1].k==='c'), sub=r.sts.filter(x=>x[1].k==='s'), miss=r.sts.filter(x=>!['c','s'].includes(x[1].k));
       const li = a => a.length? '<ul>'+a.map(([t,s])=>'<li>'+esc(t)+' <span class="meta" style="display:inline">'+esc(s.text)+'</span></li>').join('')+'</ul>' : '<div class="meta">None</div>';
-      h += '<tr class="det"><td colspan="'+(3+cols.length)+'"><div class="detail"><div><h5>Completed ('+done.length+')</h5>'+li(done)+'</div><div><h5>Submitted ('+sub.length+')</h5>'+li(sub)+'</div><div><h5>Missing ('+miss.length+')</h5>'+li(miss)+'</div>'+needsHTML(p)+commentsHTML(p)+'</div></td></tr>';
+      h += '<tr class="det"><td colspan="'+(5+cols.length)+'"><div class="detail"><div><h5>Completed ('+done.length+')</h5>'+li(done)+'</div><div><h5>Submitted ('+sub.length+')</h5>'+li(sub)+'</div><div><h5>Missing ('+miss.length+')</h5>'+li(miss)+'</div>'+needsHTML(p)+commentsHTML(p)+'</div></td></tr>';
     }
     return h;
   }).join('');
   st.last = {rows, cols};
-  el.querySelector('tbody').innerHTML = body || '<tr><td colspan="'+(3+cols.length)+'"><div class="empty">No one matches these filters.</div></td></tr>';
+  el.querySelector('tbody').innerHTML = body || '<tr><td colspan="'+(5+cols.length)+'"><div class="empty">No one matches these filters.</div></td></tr>';
+  const tot = k => rows.reduce((a,r)=>({done:a.done+r.split[k].done, total:a.total+r.split[k].total}),{done:0,total:0}), ts=tot('self'), th=tot('host');
+  $(mode+'-split').innerHTML = '<span><b>'+pctText(ts)+'</b> Self Work, online on their own <span class="meta" style="display:inline">('+ts.done+' of '+ts.total+')</span></span>'+
+    '<span><b>'+pctText(th)+'</b> Host / Schedule, with us <span class="meta" style="display:inline">('+th.done+' of '+th.total+')</span></span>';
   $(mode+'-count').textContent = rows.length+' '+(rows.length===1?'person':'people')+' · '+rows.filter(r=>r.total&&r.done===r.total).length+' all complete · '+rows.filter(r=>r.done<r.total).length+' missing items';
 }
 /* ---------- export what the table shows ---------- */
@@ -952,15 +973,15 @@ async function exportCohorts(mode){
   try{
     const X = await loadXLSX(), {rows, cols} = st.last;
     const cell = (p,r,t) => { if(!r.req.includes(t)) return 'Not required'; const s=statusOf(p,t); return s.k==='c' ? (s.label==='Done'?'Complete':s.label) : s.text; };
-    const head = ['Employee','Employee ID','Office','Job Title','Training Cycle','Training Cycle Period','Employed','Not Recommended','Complete','Required','% Complete','Submitted (waiting for HSI)','Missing','Needs (evaluations)','Comments'].concat(cols);
+    const head = ['Employee','Employee ID','Office','Job Title','Training Cycle','Training Cycle Period','Employed','Not Recommended','Complete','Required','% Complete','Self Work %','Host / Schedule %','Submitted (waiting for HSI)','Missing','Needs (evaluations)','Comments'].concat(cols);
     const data = rows.map(r=>{ const p=r.p;
       const missing = r.sts.filter(x=>!['c','s'].includes(x[1].k)).map(x=>SHORT[x[0]]||x[0]).join('; ');
-      return [p.name, p.id||'', p.office||'', p.jobTitle||'', p.cohort||'', periodLabel(p), p.employed?'Yes':'No', p.notRecommended?'Yes':'', r.done, r.total, r.total? Math.round(r.done/r.total*100)/100 : 0, r.sub, missing, (EVALNEEDS.get(nameKey(p.name))||[]).map(e=>e.date+' '+e.form+': '+e.needs.map(g=>(g[0]?g[0]+' - ':'')+g[1].join(', ')).join('; ')).join(' | '), commentsOf(p).map(c=>(c.initial?'[Initial] ':'')+c.date+(c.trainer?' '+c.trainer:'')+': '+(c.text||c.comment)).join(' | ')].concat(cols.map(t=>cell(p,r,t)));
+      return [p.name, p.id||'', p.office||'', p.jobTitle||'', p.cohort||'', periodLabel(p), p.employed?'Yes':'No', p.notRecommended?'Yes':'', r.done, r.total, r.total? Math.round(r.done/r.total*100)/100 : 0].concat(['self','host'].map(k=>r.split[k].total? parseInt(pctText(r.split[k]))/100 : 'None required'), [r.sub, missing, (EVALNEEDS.get(nameKey(p.name))||[]).map(e=>e.date+' '+e.form+': '+e.needs.map(g=>(g[0]?g[0]+' - ':'')+g[1].join(', ')).join('; ')).join(' | '), commentsOf(p).map(c=>(c.initial?'[Initial] ':'')+c.date+(c.trainer?' '+c.trainer:'')+': '+(c.text||c.comment)).join(' | ')]).concat(cols.map(t=>cell(p,r,t)));
     });
     const ws = X.utils.aoa_to_sheet([head].concat(data));
-    ws['!cols'] = head.map((h,i)=>({wch: i===0?26 : i===12?40 : Math.min(28, Math.max(10, String(h).length+2))}));
+    ws['!cols'] = head.map((h,i)=>({wch: i===0?26 : i===14?40 : Math.min(28, Math.max(10, String(h).length+2))}));
     ws['!autofilter'] = {ref: X.utils.encode_range({s:{r:0,c:0}, e:{r:data.length, c:head.length-1}})};
-    for(let i=1;i<=data.length;i++){ const a=X.utils.encode_cell({r:i,c:10}); if(ws[a]) ws[a].z='0%'; }
+    for(let i=1;i<=data.length;i++)[10,11,12].forEach(c=>{ const a=X.utils.encode_cell({r:i,c}); if(ws[a] && ws[a].t==='n') ws[a].z='0%'; });
     const list = set => set.size ? [...set].join(', ') : 'All';
     const show = {all:'Everyone',missing:'Missing items',complete:'All complete',submitted:'Has submitted',nr:'Not recommended',comments:'Has comments'}[st.show];
     const info = X.utils.aoa_to_sheet([
