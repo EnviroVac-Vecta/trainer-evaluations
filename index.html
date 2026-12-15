@@ -814,9 +814,9 @@ function periodLabel(p){
 }
 // Two kinds of training: what an employee can finish on their own online, and everything else, which we host or
 // schedule (class, hands-on or evaluation with a trainer). To move a training, add or remove its HSI name here.
-const SELF_WORK = new Set(['24 or 40 Hour Hazwoper CBT','24 or 40 Hour Hazwoper with Hands On','Tech II to Tech III Post Test Assessment','OSHA 30hr']);
+const SELF_WORK = new Set(['24 or 40 Hour Hazwoper CBT','24 or 40 Hour Hazwoper with Hands On','Tech II to Tech III Post Test Assessment']);
 // In neither percentage (still a column, and still in the Complete count).
-const NOT_SPLIT = new Set(['CDL']);
+const NOT_SPLIT = new Set(['CDL','DiSC Profile','Management and Leadership Skills for New Managers','Level Up-Part Two','OSHA 30hr']);
 function splitOf(sts){
   const s={self:{done:0,total:0}, host:{done:0,total:0}};
   sts.forEach(([t,x])=>{ if(NOT_SPLIT.has(t)) return; const g=s[SELF_WORK.has(t)?'self':'host']; g.total++; if(x.k==='c') g.done++; });
@@ -938,7 +938,7 @@ function drawCohortTable(mode){
   const cols = HIST.trainings.filter(t=>rows.some(r=>r.req.includes(t)));
   const arr = k => st.sort===k?' ↑':st.sort==='-'+k?' ↓':'';
   el.querySelector('thead').innerHTML = '<tr><th class="sticky"><button data-sort="name">Employee'+arr('name')+'</button></th><th><button data-sort="cohort">Training Cycle'+arr('cohort')+'</button></th><th><button data-sort="progress">Complete'+arr('progress')+'</button></th>'+
-    '<th title="Online, on their own: HAZWOPER CBT, Tech II to Tech III Post Test, OSHA 30"><button data-sort="self">Self Work'+arr('self')+'</button></th><th title="We host or schedule it: classes, hands-on and evaluations with a trainer"><button data-sort="host">Host / Schedule'+arr('host')+'</button></th>'+
+    '<th title="Online, on their own: HAZWOPER CBT, Tech II to Tech III Post Test"><button data-sort="self">Self Work'+arr('self')+'</button></th><th title="We host or schedule it: classes, hands-on and evaluations with a trainer"><button data-sort="host">Host / Schedule'+arr('host')+'</button></th>'+
     cols.map(t=>'<th class="tc" title="'+esc(t)+'">'+esc(SHORT[t]||t)+'</th>').join('')+'</tr>';
   const body = rows.map(r=>{
     const p=r.p, k=p.id||p.name, open=st.open.has(k);
