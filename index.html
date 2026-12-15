@@ -132,10 +132,6 @@ textarea{min-height:70px;resize:vertical}
 .evalpanel:not([hidden]){display:flex;flex-direction:column;gap:16px;width:100%;max-width:980px;margin:0 auto}
 .cohortpanel{flex-direction:column;gap:12px}
 .cohortpanel:not([hidden]){display:flex}
-.subtabs{display:flex;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--line)}
-.subtabs button{font:inherit;font-weight:600;background:none;border:0;border-bottom:3px solid transparent;padding:8px 14px;color:var(--muted);cursor:pointer}
-.subtabs button[aria-selected=true]{color:var(--fg);border-bottom-color:var(--accent)}
-.subtabs .n{font-weight:400;color:var(--muted);font-size:.85em}
 .cfilters{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:10px;align-items:end}
 @media (max-width:900px){.cfilters{grid-template-columns:1fr 1fr}}
 .msbtn{width:100%;min-height:46px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 34px 10px 12px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;color:var(--fg)}
@@ -258,6 +254,7 @@ textarea{min-height:70px;resize:vertical}
     <button type="button" role="tab" id="t-cur" aria-selected="false" aria-controls="p-cur">Current Training Cycles</button>
     <button type="button" role="tab" id="t-past" aria-selected="false" aria-controls="p-past">Past Training Cycles</button>
     <button type="button" role="tab" id="t-all" aria-selected="false" aria-controls="p-all">All Training Cycles</button>
+    <button type="button" role="tab" id="t-term" aria-selected="false" aria-controls="p-term">Terminated</button>
     <button type="button" role="tab" id="t-cmt" aria-selected="false" aria-controls="p-cmt">Comments</button>
     <button type="button" role="tab" id="t-ini" aria-selected="false" aria-controls="p-ini">Initial Comments</button>
   </nav>
@@ -290,6 +287,7 @@ textarea{min-height:70px;resize:vertical}
   <section id="p-cur" role="tabpanel" aria-labelledby="t-cur" hidden class="cohortpanel"></section>
   <section id="p-past" role="tabpanel" aria-labelledby="t-past" hidden class="cohortpanel"></section>
   <section id="p-all" role="tabpanel" aria-labelledby="t-all" hidden class="cohortpanel"></section>
+  <section id="p-term" role="tabpanel" aria-labelledby="t-term" hidden class="cohortpanel"></section>
   <section id="p-ini" role="tabpanel" aria-labelledby="t-ini" hidden class="cohortpanel">
     <div class="card">
       <p style="margin:0 0 10px;font-size:14px">Catch up the <b>Initial Comment</b> for employees in the training cycle that started in <b>September</b>. From now on it comes in automatically with each intake form.</p>
@@ -758,11 +756,11 @@ function showResult(ok, p){
 /* ---------- tabs ---------- */
 function setTab(t){
   document.body.classList.toggle('wide', t!=='eval');
-  ['eval','cur','past','all','cmt','ini'].forEach(x=>{ $('p-'+x).hidden = x!==t; $('t-'+x).setAttribute('aria-selected', x===t); });
+  ['eval','cur','past','all','term','cmt','ini'].forEach(x=>{ $('p-'+x).hidden = x!==t; $('t-'+x).setAttribute('aria-selected', x===t); });
   $('actionbar').hidden = !(t==='eval' && FORM && !$('evaluation').hidden);
   if(t==='cmt') renderCommentsTab(); else if(t==='ini') renderInitialTab(); else if(t!=='eval') renderCohorts(t);
 }
-['eval','cur','past','all','cmt','ini'].forEach(x=>$('t-'+x).addEventListener('click', ()=>setTab(x)));
+['eval','cur','past','all','term','cmt','ini'].forEach(x=>$('t-'+x).addEventListener('click', ()=>setTab(x)));
 
 /* ---------- cohorts ---------- */
 const SHORT = {'Intake Form':'Intake Form','24 or 40 Hour Hazwoper with Hands On':'HAZWOPER','Advance Blasting Classroom Training or HASC WJTA Online':'Adv. Blasting Class','Advance Blasting Hands On or WJTA Hands On Training':'Adv. Blasting Hands On','Advance Mechanics Training':'Adv. Mechanics','Basic Mechanical Troubleshooting':'Basic Mech. Troubleshoot','Basic Set Up, Troubleshooting and Equipment':'Basic Set-Up','CDL':'CDL','Defensive Driving - EnviroVac':'Defensive Driving','DiSC Profile':'DiSC','Driver Equipment Training':'Driver Equipment','Envirovac Hands On Training':'Hands On','HASC WJTA Online':'WJTA Online','Lancing Automation Training':'Lancing Automation','Level Up -Part One':'Level Up 1','Level Up-Part Two':'Level Up 2','Management and Leadership Skills for New Managers':'Mgmt & Leadership','OSHA 30hr':'OSHA 30','Operator Training':'Operator Training','Tech I to Tech II Skill Assessment':'Tech I to II','Tech II to Tech III Post Test Assessment':'Tech II to III Post Test','Tech II to Tech III Skill Assessment':'Tech II to III','WJTA Hands On Training':'WJTA Hands On'};
@@ -821,8 +819,8 @@ const newCV = () => ({q:'',ees:new Set(),offices:new Set(),trainings:new Set(),s
 const STAT_GROUPS = [['Complete',['c']],['Submitted',['s']],['Incomplete',['i','d','u']]];
 const statGroup = k => (STAT_GROUPS.find(g=>g[1].includes(k))||['Incomplete'])[0];
 const panelOf = mode => $('p-'+mode);
-const TAB_NAME = {cur:'Current Training Cycles', past:'Past Training Cycles', all:'All Training Cycles'};
-const CV = {cur:newCV(), past:newCV(), all:newCV()};
+const TAB_NAME = {cur:'Current Training Cycles', past:'Past Training Cycles', all:'All Training Cycles', term:'Terminated'};
+const CV = {cur:newCV(), past:newCV(), all:newCV(), term:newCV()};
 // Multi-select dropdown: a button that opens a searchable checkbox list.
 function msHTML(id,label,opts,allText){
   return '<div class="field ms" id="'+id+'"><label for="'+id+'-b">'+label+'</label><button type="button" class="msbtn" id="'+id+'-b" aria-haspopup="true" aria-expanded="false">'+allText+'</button>'+
@@ -849,8 +847,10 @@ function msWire(id,set,allText,many,onChange){
 function cohortPeople(mode){
   const today = todayISO();
   const current = p => p.employed && (p.end ? p.end>=today : !!p.inHSIReport);
-  if(mode==='all') return HIST.people.slice();   // everyone, current and past
-  return HIST.people.filter(p=> mode==='cur' ? current(p) : (!current(p) && (p.end || !p.employed)));
+  // No longer employed (Inactive in HSI): only on the Terminated tab, never on the cycle tabs.
+  if(mode==='term') return HIST.people.filter(p=>!p.employed);
+  if(mode==='all') return HIST.people.filter(p=>p.employed);   // current and past
+  return HIST.people.filter(p=> mode==='cur' ? current(p) : (p.employed && !current(p) && p.end));
 }
 function selectHTML(id,label,vals,cur,all){ return '<div class="field"><label for="'+id+'">'+label+'</label><select id="'+id+'"><option value="">'+all+'</option>'+vals.map(v=>'<option'+(v===cur?' selected':'')+'>'+esc(v)+'</option>').join('')+'</select></div>'; }
 function renderCohorts(mode){
@@ -859,9 +859,7 @@ function renderCohorts(mode){
   const all = cohortPeople(mode);
   const uniq = f => [...new Set(all.map(f).filter(Boolean))].sort();
   if(!el.querySelector('.cfilters')){
-    el.innerHTML = (mode==='past' ? '<div class="subtabs" role="tablist" aria-label="Active or inactive">'+
-        [['','All'],['active','Active'],['inactive','Inactive']].map(([v,l])=>'<button type="button" role="tab" data-act="'+v+'" aria-selected="'+((st.act||'')===v)+'">'+l+' <span class="n" data-actn="'+v+'"></span></button>').join('')+'</div>' : '')+
-      '<div class="cfilters">'+
+    el.innerHTML = '<div class="cfilters">'+
       '<div class="field q"><label for="'+mode+'-q">Find a person</label><input type="search" id="'+mode+'-q" placeholder="Name or ID"></div>'+
       msHTML(mode+'-ees','Employees',[...all].sort((a,b)=>a.name.localeCompare(b.name)).map(p=>({v:p.name,sub:p.office})).filter((o,i,a)=>!i||a[i-1].v!==o.v),'All employees')+
       msHTML(mode+'-offices','Office',uniq(p=>p.office).map(v=>({v})),'All offices')+
@@ -881,8 +879,6 @@ function renderCohorts(mode){
     const redraw=()=>drawCohortTable(mode);
     const syncs=[msWire(mode+'-ees',st.ees,'All employees','employees',redraw), msWire(mode+'-offices',st.offices,'All offices','offices',redraw), msWire(mode+'-trainings',st.trainings,'All trainings','trainings',redraw), msWire(mode+'-stat',st.stat,'All statuses','statuses',redraw)];
     $(mode+'-export').addEventListener('click',()=>exportCohorts(mode));
-    el.querySelectorAll('.subtabs [data-act]').forEach(b=>b.addEventListener('click',()=>{ st.act=b.dataset.act;
-      el.querySelectorAll('.subtabs [data-act]').forEach(x=>x.setAttribute('aria-selected', String(x===b))); drawCohortTable(mode); }));
     $(mode+'-clear').addEventListener('click',()=>{ st.q=''; st.cohort=''; st.period=''; st.show='all'; st.ees.clear(); st.offices.clear(); st.trainings.clear(); st.stat.clear();
       $(mode+'-q').value=''; ['cohort','period'].forEach(k=>$(mode+'-'+k).value=''); $(mode+'-show').value='all'; syncs.forEach(f=>f()); redraw(); });
     el.querySelector('table').addEventListener('click',e=>{
@@ -893,8 +889,6 @@ function renderCohorts(mode){
   }
   drawCohortTable(mode);
 }
-// Active / Inactive: HSI member status when the report has it, otherwise still employed (in the HSI report).
-const isInactive = p => p.memberStatus ? p.memberStatus==='Inactive' : !p.employed;
 function drawCohortTable(mode){
   const el = panelOf(mode), st = CV[mode];
   const q = st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -909,7 +903,6 @@ function drawCohortTable(mode){
     if(q.length && !q.every(t=>(p.name+' '+p.id).toLowerCase().includes(t))) return false;
     if(st.ees.size && !st.ees.has(p.name)) return false;
     if(st.offices.size && !st.offices.has(p.office)) return false;
-    if(st.act && (st.act==='inactive') !== isInactive(p)) return false;
     if(st.cohort && p.cohort!==st.cohort) return false;
     if(st.period && periodLabel(p)!==st.period) return false;
     if(st.show==='missing' && !(r.done<r.total)) return false;
@@ -943,8 +936,6 @@ function drawCohortTable(mode){
   }).join('');
   st.last = {rows, cols};
   el.querySelector('tbody').innerHTML = body || '<tr><td colspan="'+(3+cols.length)+'"><div class="empty">No one matches these filters.</div></td></tr>';
-  if(mode==='past'){ const ps=cohortPeople('past'); const n={'':ps.length, active:ps.filter(p=>!isInactive(p)).length, inactive:ps.filter(isInactive).length};
-    el.querySelectorAll('[data-actn]').forEach(x=>x.textContent='('+n[x.dataset.actn]+')'); }
   $(mode+'-count').textContent = rows.length+' '+(rows.length===1?'person':'people')+' · '+rows.filter(r=>r.total&&r.done===r.total).length+' all complete · '+rows.filter(r=>r.done<r.total).length+' missing items';
 }
 /* ---------- export what the table shows ---------- */
@@ -996,7 +987,7 @@ async function loadLog(){
     rows.forEach(x=>addSubmission({employee:x['Employee']||x.employee, formId:x['Form ID']||x.formId, date:toISO(x['Evaluation Date']||x.evaluationDate||x['Submitted At'])}));
     rows.forEach(x=>addEvalNeeds(x, toISO));
     if(!$('p-cmt').hidden) renderCommentsTab();
-    ['cur','past','all'].forEach(m=>{ if(!$('p-'+m).hidden) drawCohortTable(m); });
+    ['cur','past','all','term'].forEach(m=>{ if(!$('p-'+m).hidden) drawCohortTable(m); });
   }catch(e){}
 }
 
@@ -1062,7 +1053,7 @@ async function loadComments(){
     let rows = await r.json(); rows = Array.isArray(rows)? rows : (rows.value||rows.rows||[]);
     COMMENTS.clear();
     rows.forEach(x=>addComment({employee:x['Employee']||x.employee, trainer:x['Trainer']||x.trainer||'', comment:x['Comment']||x.comment||'', date:excelISO(x['Date']||x.date)}));
-    ['cur','past','all'].forEach(m=>{ if(!$('p-'+m).hidden) drawCohortTable(m); });
+    ['cur','past','all','term'].forEach(m=>{ if(!$('p-'+m).hidden) drawCohortTable(m); });
     if(!$('p-cmt').hidden) renderCommentsTab();
     if(!$('p-ini').hidden) renderInitialTab();
   }catch(e){}
@@ -1101,7 +1092,7 @@ function cmtPick(name){
 const iniMonth = () => { const t=todayISO(), y=+t.slice(0,4), m=+t.slice(5,7); return (m>=9? y : y-1)+'-09'; };
 function renderInitialTab(){
   const tr = $('ini-trainer'); if(!tr.value) tr.value = lsGet(LS_TRAINER) || $('trainer').value || '';
-  const sep = iniMonth(), people = cmtPeople().filter(p=>String(p.start||'').startsWith(sep)), offSel = $('ini-office');
+  const sep = iniMonth(), people = cmtPeople().filter(p=>p.employed && String(p.start||'').startsWith(sep)), offSel = $('ini-office');
   if(offSel.options.length<=1) [...new Set(people.map(p=>p.office).filter(Boolean))].sort().forEach(o=>offSel.add(new Option(o,o)));
   const q = $('ini-q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), off = offSel.value, show = $('ini-show').value;
   const rows = people.filter(p=> (!off || p.office===off) && q.every(t=>p.name.toLowerCase().includes(t)) &&

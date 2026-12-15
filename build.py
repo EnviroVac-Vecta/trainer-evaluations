@@ -234,6 +234,51 @@ def merge_cohort_report(history, report):
     return history
 
 
+def apply_member_status(history, xlsx_bytes):
+    """Active / Inactive from the HSI member list (HSI Data.xlsx). Inactive = no longer employed: the site
+    shows them only on the Terminated tab. Someone who goes back to Active returns to the cycle tabs."""
+    ws = load_workbook(io.BytesIO(xlsx_bytes), read_only=True, data_only=True).worksheets[0]
+    rows = list(ws.iter_rows(values_only=True))
+    hi = next((i for i, r in enumerate(rows[:15]) if {"firstname", "lastname", "status"} <= {norm(c) for c in r}), None)
+    if hi is None:
+        print("::warning title=Terminated tab not updated::The HSI member list has no First Name / Last Name / Status columns.")
+        return
+    h = [norm(c) for c in rows[hi]]
+    fi, la, st = h.index("firstname"), h.index("lastname"), h.index("status")
+    by_id, by_name, active = {}, {}, 0
+    for r in rows[hi + 1:]:
+        status = str(r[st] or "").strip().lower()
+        if not r[fi] or status not in ("active", "inactive"):
+            continue
+        last, _, emp_id = [x.strip() for x in str(r[la] or "").partition(",")]
+        is_active = status == "active"
+        active += is_active
+        # Listed twice (an old account and a rehire): any Active one counts as employed.
+        if emp_id:
+            by_id[emp_id] = by_id.get(emp_id, False) or is_active
+        by_name.setdefault(name_key(f"{r[fi]} {last}"), []).append(is_active)
+    if active < 50:   # a partial or broken export must not move everyone to Terminated
+        print(f"::warning title=Terminated tab not updated::The HSI member list only has {active} Active people.")
+        return
+    gone, back = [], []
+    for p in history["people"]:
+        if p.get("id"):
+            now = by_id.get(p["id"])
+        else:   # no employee ID: use the name only when a single person has it
+            same = by_name.get(name_key(p["name"]), [])
+            now = same[0] if len(same) == 1 else None
+        if now is None:
+            continue
+        was = p.get("employed", True)
+        p["employed"], p["memberStatus"] = now, "Active" if now else "Inactive"
+        if was and not now:
+            gone.append(p["name"])
+        elif now and not was:
+            back.append(p["name"])
+    total = sum(1 for p in history["people"] if not p.get("employed", True))
+    print(f"::notice title=Terminated::{total} on the Terminated tab. Newly moved: {', '.join(gone) or 'none'}. Back to Active: {', '.join(back) or 'none'}.")
+
+
 def send_trainer_report(history):
     """Trainer copy (colored Excel) to the "Trainer Report - Save file" flow -> Project Polarity, same name every day.
     Never published on the public site."""
@@ -315,11 +360,14 @@ def main():
     cohort = get_cohort_file()
     if cohort:
         history = merge_cohort_report(history, read_cohort_report(cohort))
+    data = get_data_file()
+    if data:
+        apply_member_status(history, data)
+    if cohort or data:
         # Save the updated history so people are remembered after they leave the report.
         with open(os.path.join(HERE, "history.json"), "w") as f:
             json.dump(history, f, indent=1)
     send_trainer_report(history)
-    data = get_data_file()
     roster = read_roster(data) if data else history.pop("roster", [])
     history.pop("roster", None)
     with open(os.path.join(OUT, "data.json"), "w") as f:

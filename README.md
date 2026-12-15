@@ -8,7 +8,7 @@ Site: **https://envirovac-vecta.github.io/trainer-evaluations/**
 
 | File | What it does |
 |---|---|
-| `index.html` | the site (Evaluations, Current / Past / All Training Cycles tabs) |
+| `index.html` | the site (Evaluations, Current / Past / All Training Cycles, Terminated and comments tabs) |
 | `history.json` | cohort history imported once from the Trainer Tracker (`tools/import_tracker.py`) |
 | `forms.json` | the 10 evaluations: sections, items, rating scale |
 | `trainers.txt` | trainer names for the picker, one per line |
@@ -29,7 +29,7 @@ Site: **https://envirovac-vecta.github.io/trainer-evaluations/**
 | `COMMENT_SAVE_URL` | HTTP URL of the "Comments - Save" flow (trainer comments on the Training Cycle tabs) |
 | `COMMENT_READ_URL` | HTTP URL of the "Comments - Read" flow (shows the comments) |
 | `TRAINER_REPORT_URL` | optional - HTTP URL of the "Trainer Report - Save file" flow: the build sends a colored **Training Cycle Report.xlsx** (one row per person, a column per training) there every day, for the trainers in Project Polarity. Built by `tools/trainer_report.py`. |
-| `EVAL_DATA_URL` | optional - HTTP URL of a flow that sends `HSI Data.xlsx` (Active employees for the picker) |
+| `EVAL_DATA_URL` | optional - HTTP URL of a flow that sends `HSI Data.xlsx` (Active employees for the picker, and Active / Inactive for the Terminated tab) |
 
 After adding or changing a secret: Actions → **Publish Evaluations Site** → **Run workflow**.
 
@@ -64,7 +64,8 @@ Copy the trigger URL into the `EVAL_LOG_URL` secret.
   `hsi_cohort` bot) and updates `history.json`: completions, incomplete/delinquent items, cohort, and anyone new
   to a cohort. People stay in the history after they drop off the report, so past cohorts are kept.
   The workflow commits the updated `history.json` back to the repo ("Daily cohort history update").
-- **Current Training Cycles:** people whose training cycle hasn't ended. **Past Training Cycles:** ended, or no longer employed. **All Training Cycles:** everyone.
+- **Current Training Cycles:** people whose training cycle hasn't ended. **Past Training Cycles:** ended. **All Training Cycles:** current and past. These three only show people still employed.
+- **Terminated:** anyone Inactive in the HSI member list (`HSI Data.xlsx`, checked by every build), with their full history. They are left off the cycle tabs and Initial Comments; if HSI shows them Active again they go back.
 - Filters: find a person, Employees, Office, Training and Status (pick several in each), Training Cycle, Training cycle period, Show. Picking trainings shows only those columns and counts complete/missing on just those trainings.
 - **Status** (Complete, Submitted, Incomplete): shows people with at least one shown training in a picked status and fades the other cells. Incomplete includes Delinquent and ?. Pair it with Training to see, for example, everyone still incomplete on Operator Training.
 - **Export to Excel** downloads exactly what the table shows (same filters): one row per person with every shown training's status, plus a Filters sheet listing what was applied.
