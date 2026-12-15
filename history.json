@@ -1326,7 +1326,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Galvez, Alejandro - Complete.pdf"
+   "intakeFile": "Galvez, Alejandro - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Astrid Galindo",
@@ -1344,7 +1345,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Galindo, Astrid - Complete.pdf"
+   "intakeFile": "Galindo, Astrid - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Charles Brunson",
@@ -1387,7 +1389,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Brunson, Charles-Complete.pdf"
+   "intakeFile": "Brunson, Charles-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Christopher Garrett",
@@ -1430,7 +1433,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-13",
-   "intakeFile": "Garrett, Christopher -Complete.pdf"
+   "intakeFile": "Garrett, Christopher -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Chucky Dingle",
@@ -1471,7 +1475,8 @@
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Active"
   },
   {
    "name": "Cortuz Javon Byrd",
@@ -1514,7 +1519,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Byrd, Cortez -Complete.pdf"
+   "intakeFile": "Byrd, Cortez -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Craig Watkins",
@@ -1525,7 +1531,7 @@
    "cohortDates": "4 Month 1.1.2026 to 4.30.2026",
    "start": "2026-01-01",
    "end": "2026-04-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
@@ -1555,7 +1561,8 @@
    "lastSeen": "2026-11-04",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Watkins, Craig-Complete.pdf"
+   "intakeFile": "Watkins, Craig-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Daniel Pitts",
@@ -1598,7 +1605,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Pitts, Daniel-Complete.pdf"
+   "intakeFile": "Pitts, Daniel-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Dario Olivas",
@@ -1616,7 +1624,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Olivas, Darion - Complete.pdf"
+   "intakeFile": "Olivas, Darion - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Darnell Ragin",
@@ -1659,7 +1668,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Ragin, Darnell -Complete.pdf"
+   "intakeFile": "Ragin, Darnell -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Darron Armstrong",
@@ -1702,7 +1712,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Armstrong, Darrin -Complete.pdf"
+   "intakeFile": "Armstrong, Darrin -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "DeMario Brown",
@@ -1745,7 +1756,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-13",
-   "intakeFile": "Brown, Demario -Complete.pdf"
+   "intakeFile": "Brown, Demario -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Demetrick Anywa Simmons",
@@ -1788,7 +1800,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Simmons, Demetrick -Complete.pdf"
+   "intakeFile": "Simmons, Demetrick -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Derrick Slay",
@@ -1831,7 +1844,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Slay, Derrick-Completed.pdf"
+   "intakeFile": "Slay, Derrick-Completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Dexter Henry",
@@ -1872,7 +1886,8 @@
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": true
+   "intake": true,
+   "memberStatus": "Active"
   },
   {
    "name": "Dominique Mitchell",
@@ -1915,7 +1930,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Mitchell, Dominique -Complete.pdf"
+   "intakeFile": "Mitchell, Dominique -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Donte Dorman",
@@ -1958,7 +1974,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Dorman, Donte-Complete.pdf"
+   "intakeFile": "Dorman, Donte-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Eduardo Fernandez G.",
@@ -1976,7 +1993,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Fernandez G., Eduardo - Complete.pdf"
+   "intakeFile": "Fernandez G., Eduardo - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Efrain Moreno",
@@ -1994,7 +2012,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Moreno, Efrain-Complete.pdf"
+   "intakeFile": "Moreno, Efrain-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Eric Robinson",
@@ -2035,7 +2054,8 @@
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Active"
   },
   {
    "name": "Eric Williams",
@@ -2078,7 +2098,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Williams, Eric-Complete.pdf"
+   "intakeFile": "Williams, Eric-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Forrest Harpole",
@@ -2121,7 +2142,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-02",
-   "intakeFile": "Harpole, Forrest -completed.pdf"
+   "intakeFile": "Harpole, Forrest -completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Frank C Shropshire",
@@ -2164,7 +2186,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-09-14",
-   "intakeFile": "Shropshire, Frank -Complete.pdf"
+   "intakeFile": "Shropshire, Frank -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Frank Cokley",
@@ -2207,7 +2230,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-24",
-   "intakeFile": "Cokley, Frank -Complete.pdf"
+   "intakeFile": "Cokley, Frank -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Hayden Patrick Toler",
@@ -2250,7 +2274,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-05-04",
-   "intakeFile": "Toler, Hayden-Complete.pdf"
+   "intakeFile": "Toler, Hayden-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Henry Moore",
@@ -2293,7 +2318,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Moore, Henry-Complete.pdf"
+   "intakeFile": "Moore, Henry-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Howard Shelly",
@@ -2336,7 +2362,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-20",
-   "intakeFile": "Shelly, Howard-Complete.pdf"
+   "intakeFile": "Shelly, Howard-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Israel Gonzalez Milian",
@@ -2379,7 +2406,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Gonzalez, Israel -Complete.pdf"
+   "intakeFile": "Gonzalez, Israel -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "JaNardreon Jones",
@@ -2422,7 +2450,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-09-14",
-   "intakeFile": "Jones, JaNardreon -Complete.pdf"
+   "intakeFile": "Jones, JaNardreon -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jalen J Clea",
@@ -2440,7 +2469,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Clea, Jalen-Complete.pdf"
+   "intakeFile": "Clea, Jalen-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Jalen Simmons",
@@ -2483,7 +2513,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Simmons, Jalen -Completed.pdf"
+   "intakeFile": "Simmons, Jalen -Completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jamaree Jenkins",
@@ -2501,7 +2532,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Jenkins, Jamaree -Complete.pdf"
+   "intakeFile": "Jenkins, Jamaree -Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "James Anthony Hornsby",
@@ -2519,7 +2551,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Hornsby, Andy-Complete.pdf"
+   "intakeFile": "Hornsby, Andy-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Javonte Morgan",
@@ -2562,7 +2595,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Morgan, Javante -Complete.pdf"
+   "intakeFile": "Morgan, Javante -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jeffery Demon Miller",
@@ -2580,7 +2614,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-07-22",
-   "intakeFile": "Miller, Jeffery -Complete.pdf"
+   "intakeFile": "Miller, Jeffery -Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Johanny Gabriela Oropeza",
@@ -2591,7 +2626,7 @@
    "cohortDates": "4 Month 1.1.2026 to 4.30.2026",
    "start": "2026-01-01",
    "end": "2026-04-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech I to Tech II",
    "trainings": {
@@ -2621,7 +2656,8 @@
    "lastSeen": "2026-11-03",
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Oropeza, Johanny Gabriela - Complete.pdf"
+   "intakeFile": "Oropeza, Johanny Gabriela - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Jonathon L Roberts",
@@ -2664,7 +2700,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Roberts, Jonathan-Complete.pdf"
+   "intakeFile": "Roberts, Jonathan-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Kendall Blake Hardin",
@@ -2707,7 +2744,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Hardin, Kendall -Complete.pdf"
+   "intakeFile": "Hardin, Kendall -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Landon Ray Nye",
@@ -2725,7 +2763,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-02",
-   "intakeFile": "Nye, Landon -Completed.pdf"
+   "intakeFile": "Nye, Landon -Completed.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Louie Barnett",
@@ -2768,7 +2807,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-22",
-   "intakeFile": "Barnett, Louie -Complete.pdf"
+   "intakeFile": "Barnett, Louie -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Luis Jose Sanchez Herndandez",
@@ -2786,7 +2826,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Sanchez Herndandez, Luis Jose - Complete.pdf"
+   "intakeFile": "Sanchez Herndandez, Luis Jose - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Marcello Conde",
@@ -2797,7 +2838,7 @@
    "cohortDates": "4 Month 1.1.2026 to 4.30.2026",
    "start": "2026-01-01",
    "end": "2026-04-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech III to Jr. Operator",
    "trainings": {
@@ -2827,7 +2868,8 @@
    "lastSeen": "2026-11-10",
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Conde, Marcello - Complete.pdf"
+   "intakeFile": "Conde, Marcello - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Marcus Geathers",
@@ -2845,7 +2887,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-30",
-   "intakeFile": "Geathers, Marcus-Complete.pdf"
+   "intakeFile": "Geathers, Marcus-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Marian Giselle Sanchez Perera",
@@ -2856,7 +2899,7 @@
    "cohortDates": "4 Month 1.1.2026 to 4.30.2026",
    "start": "2026-01-01",
    "end": "2026-04-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech I to Tech II",
    "trainings": {
@@ -2886,7 +2929,8 @@
    "lastSeen": "2026-11-10",
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Sanchez Perera, Marian Giselle - Complete.pdf"
+   "intakeFile": "Sanchez Perera, Marian Giselle - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Matthew Murphy",
@@ -2904,7 +2948,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Murphy, Matthew -Complete.pdf"
+   "intakeFile": "Murphy, Matthew -Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Maxwell Richardson",
@@ -2947,7 +2992,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Richardson, Maxwell - Complete.pdf"
+   "intakeFile": "Richardson, Maxwell - Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Micheal D Stevens",
@@ -2990,7 +3036,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Stevens, Micheal -Complete.pdf"
+   "intakeFile": "Stevens, Micheal -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Mitchell Logan Mcmullin",
@@ -3033,7 +3080,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-14",
-   "intakeFile": "McMullin, Michell -Complete.pdf"
+   "intakeFile": "McMullin, Michell -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Nelvin Eric Murray",
@@ -3076,7 +3124,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Murray, Nelvin -Completed.pdf"
+   "intakeFile": "Murray, Nelvin -Completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "NiTwaun Hill",
@@ -3119,7 +3168,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-12",
-   "intakeFile": "Hill, NiTwaun -Complete.pdf"
+   "intakeFile": "Hill, NiTwaun -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Quantez Foster",
@@ -3130,7 +3180,7 @@
    "cohortDates": "8 Month 1.1.2026 to 8.31.2026",
    "start": "2026-01-01",
    "end": "2026-08-31",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
@@ -3160,7 +3210,8 @@
    "lastSeen": "2026-11-10",
    "intake": true,
    "intakeDate": "2026-05-11",
-   "intakeFile": "Foster, Quantez - Complete.pdf"
+   "intakeFile": "Foster, Quantez - Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Reginald A Norfleet",
@@ -3178,7 +3229,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Norfleet, Reginald -Complete.pdf"
+   "intakeFile": "Norfleet, Reginald -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Ricky Turner",
@@ -3221,7 +3273,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Turner, Ricky -Complete.pdf"
+   "intakeFile": "Turner, Ricky -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Robbion Carter",
@@ -3264,7 +3317,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-24",
-   "intakeFile": "Carter, Robbion -Complete.pdf"
+   "intakeFile": "Carter, Robbion -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Robert Lee Hoban",
@@ -3307,7 +3361,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-03-30",
-   "intakeFile": "Hoban, Robert -Complete.pdf"
+   "intakeFile": "Hoban, Robert -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Robert Nathaniel Cooper",
@@ -3348,7 +3403,8 @@
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": true
+   "intake": true,
+   "memberStatus": "Active"
   },
   {
    "name": "Rodney Terrell Edwards",
@@ -3391,7 +3447,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Edwards, Rodney -Completed.pdf"
+   "intakeFile": "Edwards, Rodney -Completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Ron Black",
@@ -3434,7 +3491,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-02",
-   "intakeFile": "Black, Ron -completed.pdf"
+   "intakeFile": "Black, Ron -completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Samuel Laury",
@@ -3477,7 +3535,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-29",
-   "intakeFile": "Laury, Samuel -Complete.pdf"
+   "intakeFile": "Laury, Samuel -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Sean Mullenix",
@@ -3520,7 +3579,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-28",
-   "intakeFile": "Mullinix Sean-Complete.pdf"
+   "intakeFile": "Mullinix Sean-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Sherman L Smith",
@@ -3563,7 +3623,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-24",
-   "intakeFile": "Smith, Sherman -Complete.pdf"
+   "intakeFile": "Smith, Sherman -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Stafphon Williams",
@@ -3606,7 +3667,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-17",
-   "intakeFile": "Williams, Stafphon-Complete.pdf"
+   "intakeFile": "Williams, Stafphon-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Tate O Titus",
@@ -3649,7 +3711,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-24",
-   "intakeFile": "Titus, Tate -Complete.pdf"
+   "intakeFile": "Titus, Tate -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Terrence A Singleton",
@@ -3692,7 +3755,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-02-24",
-   "intakeFile": "Singleton, Terrence-Complete.pdf"
+   "intakeFile": "Singleton, Terrence-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Tyler Tubby",
@@ -3735,7 +3799,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Tubby, Tyler -Complete.pdf"
+   "intakeFile": "Tubby, Tyler -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Walter Johnson",
@@ -3776,7 +3841,8 @@
    "inHSIReport": true,
    "period": "Jan 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": true
+   "intake": true,
+   "memberStatus": "Active"
   },
   {
    "name": "Adam C Hampton",
@@ -3819,7 +3885,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-10",
-   "intakeFile": "Hampton, Adam-Completed.pdf"
+   "intakeFile": "Hampton, Adam-Completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Albert Deayne Buckley",
@@ -3862,7 +3929,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-14",
-   "intakeFile": "Buckley, Albert-Complete.pdf"
+   "intakeFile": "Buckley, Albert-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Alex Crews",
@@ -3905,7 +3973,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-20",
-   "intakeFile": "Crew, Alex-Complete.pdf"
+   "intakeFile": "Crew, Alex-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Anthony Paul Whaley",
@@ -3948,7 +4017,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-24",
-   "intakeFile": "Whaley, Paul-completed.pdf"
+   "intakeFile": "Whaley, Paul-completed.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Cavaris Rashad Lanier",
@@ -3991,7 +4061,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-10",
-   "intakeFile": "Lanier, Cavaris-Complete.pdf"
+   "intakeFile": "Lanier, Cavaris-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Chance Hudson",
@@ -4002,14 +4073,15 @@
    "cohortDates": "4 Month 5.1.2026 to 8.30.2026",
    "start": "2026-05-01",
    "end": "2026-08-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech I to Tech II",
    "trainings": {},
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-08-11",
-   "intakeFile": "Hudson, Chance-complete.pdf"
+   "intakeFile": "Hudson, Chance-complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Clayton Gene Griffin",
@@ -4020,7 +4092,7 @@
    "cohortDates": "12 Month 5.1.2026 to 4.30.2027",
    "start": "2026-05-01",
    "end": "2027-04-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Crew Leader to Supervisor",
    "trainings": {
@@ -4050,7 +4122,8 @@
    "lastSeen": "2026-11-16",
    "intake": true,
    "intakeDate": "2026-08-28",
-   "intakeFile": "Griffing, Clayton-Complete.pdf"
+   "intakeFile": "Griffing, Clayton-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Cole Alexander Michelin",
@@ -4068,7 +4141,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-06-10",
-   "intakeFile": "Michelin, Cole-Complete.pdf"
+   "intakeFile": "Michelin, Cole-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Cortez Jamal Sharp",
@@ -4111,7 +4185,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-11",
-   "intakeFile": "Sharp, Cortez-Complete.pdf"
+   "intakeFile": "Sharp, Cortez-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Darius Mull",
@@ -4154,7 +4229,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Mull, Darius-complete.pdf"
+   "intakeFile": "Mull, Darius-complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "David Decker",
@@ -4165,7 +4241,7 @@
    "cohortDates": "4 Month 5.1.2026 to 8.30.2026",
    "start": "2026-05-01",
    "end": "2026-08-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
@@ -4193,7 +4269,8 @@
    "inHSIReport": true,
    "period": "May 2026 - Aug 2026",
    "lastSeen": "2026-11-10",
-   "intake": true
+   "intake": true,
+   "memberStatus": "Inactive"
   },
   {
    "name": "David Williams",
@@ -4236,7 +4313,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-14",
-   "intakeFile": "Williams, David -Complete.pdf"
+   "intakeFile": "Williams, David -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Demetrios Petty",
@@ -4279,7 +4357,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-17",
-   "intakeFile": "Petty, Demetrius-Complete.pdf"
+   "intakeFile": "Petty, Demetrius-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Derrion Nash",
@@ -4322,7 +4401,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Nash, Darrion-Complete.pdf"
+   "intakeFile": "Nash, Darrion-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jonathan Ferguson",
@@ -4365,7 +4445,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-06-11",
-   "intakeFile": "Ferguson, Jonathan-complete.pdf"
+   "intakeFile": "Ferguson, Jonathan-complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jonathan Hunter Peterman",
@@ -4408,7 +4489,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-21",
-   "intakeFile": "Peterman, Jonathan-complete.pdf"
+   "intakeFile": "Peterman, Jonathan-complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Kevin Hardin",
@@ -4451,7 +4533,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Hardin, Kevin-Complete.pdf"
+   "intakeFile": "Hardin, Kevin-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Kevin M McCall",
@@ -4494,7 +4577,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-06-26",
-   "intakeFile": "McCall, Kevin-Complete.pdf"
+   "intakeFile": "McCall, Kevin-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Ladarius Andre Tate",
@@ -4537,7 +4621,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-14",
-   "intakeFile": "Tate, Ladarius-Complete.pdf"
+   "intakeFile": "Tate, Ladarius-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Lennox Spann",
@@ -4580,7 +4665,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-13",
-   "intakeFile": "Spann, Lennox-Complete.pdf"
+   "intakeFile": "Spann, Lennox-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Mercury Coleman",
@@ -4623,7 +4709,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-04-02",
-   "intakeFile": "Coleman, Mercury -Complete.pdf"
+   "intakeFile": "Coleman, Mercury -Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Quinton Meaders",
@@ -4641,7 +4728,8 @@
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-08-20",
-   "intakeFile": "Meaders, Quinton-complete.pdf"
+   "intakeFile": "Meaders, Quinton-complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Robert Michael Swindle",
@@ -4684,7 +4772,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-05-15",
-   "intakeFile": "Swindle, Robert-Complete.pdf"
+   "intakeFile": "Swindle, Robert-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Taiveon Cardel Robbins",
@@ -4695,12 +4784,13 @@
    "cohortDates": "4 Month 5.1.2026 to 8.30.2026",
    "start": "2026-05-01",
    "end": "2026-08-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech I to Tech II",
    "trainings": {},
    "inHSIReport": false,
-   "intake": true
+   "intake": true,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Tevin Brown",
@@ -4743,7 +4833,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Brown, Tevin-Complete.pdf"
+   "intakeFile": "Brown, Tevin-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "William Davis",
@@ -4786,7 +4877,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-08-07",
-   "intakeFile": "Davis, William-Complete.pdf"
+   "intakeFile": "Davis, William-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Yexi Carolina Rodriguez A.",
@@ -4829,7 +4921,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-07-22",
-   "intakeFile": "Rodriguez, Yexi-complete.pdf"
+   "intakeFile": "Rodriguez, Yexi-complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Zoriah Mobley",
@@ -4840,7 +4933,7 @@
    "cohortDates": "4 Month 5.1.2026 to 8.30.2026",
    "start": "2026-05-01",
    "end": "2026-08-30",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
@@ -4869,7 +4962,8 @@
    "period": "May 2026 - Aug 2026",
    "intake": true,
    "intakeDate": "2026-08-13",
-   "intakeFile": "Mobley, Zoriah-Complete.pdf"
+   "intakeFile": "Mobley, Zoriah-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Zyon Shemar Bennett",
@@ -4912,7 +5006,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-06-10",
-   "intakeFile": "Bennett, Zyon-complete.pdf"
+   "intakeFile": "Bennett, Zyon-complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Andrew Bryant",
@@ -4955,7 +5050,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Bryant, Andrew-Complete.pdf"
+   "intakeFile": "Bryant, Andrew-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Antonio Alvin King",
@@ -4996,7 +5092,8 @@
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
    "lastSeen": "2026-12-15",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Active"
   },
   {
    "name": "Austin Williams",
@@ -5039,7 +5136,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-15",
-   "intakeFile": "Williams, Austin-Complete.pdf"
+   "intakeFile": "Williams, Austin-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Brian Randale Meaders",
@@ -5082,7 +5180,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-20",
-   "intakeFile": "Meaders, Brian-Complete.pdf"
+   "intakeFile": "Meaders, Brian-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Bryan Williamson",
@@ -5125,7 +5224,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Williamson, Bryan-Complete.pdf"
+   "intakeFile": "Williamson, Bryan-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Bryson Malik Ellis",
@@ -5168,7 +5268,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-09",
-   "intakeFile": "Ellis, Bryson-Complete.pdf"
+   "intakeFile": "Ellis, Bryson-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Christian Cunningham",
@@ -5209,7 +5310,8 @@
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
    "lastSeen": "2026-12-15",
-   "intake": true
+   "intake": true,
+   "memberStatus": "Active"
   },
   {
    "name": "Christian Michael Revelle",
@@ -5225,7 +5327,8 @@
    "cohort": "Tech I to Tech II",
    "trainings": {},
    "inHSIReport": false,
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Curtis Neely",
@@ -5268,7 +5371,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-15",
-   "intakeFile": "Neely, Curtis-Complete.pdf"
+   "intakeFile": "Neely, Curtis-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Deandra Shondrecus Buck",
@@ -5279,14 +5383,15 @@
    "cohortDates": "4 Month 9.1.2026 to 12.31.2026",
    "start": "2026-09-01",
    "end": "2026-12-31",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {},
    "inHSIReport": false,
    "intake": true,
    "intakeDate": "2026-10-06",
-   "intakeFile": "Buck, Deandra-Complete.pdf"
+   "intakeFile": "Buck, Deandra-Complete.pdf",
+   "memberStatus": "Inactive"
   },
   {
    "name": "Dewon R Monroe",
@@ -5329,7 +5434,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-06",
-   "intakeFile": "Monroe, Dewon-Complete.pdf"
+   "intakeFile": "Monroe, Dewon-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Diquawn Washington",
@@ -5372,7 +5478,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-09",
-   "intakeFile": "Washington, Diquawn-Complete.pdf"
+   "intakeFile": "Washington, Diquawn-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Donell Jerome White",
@@ -5415,7 +5522,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "White, Donell-Complete.pdf"
+   "intakeFile": "White, Donell-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Donnie Bush",
@@ -5458,7 +5566,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-15",
-   "intakeFile": "Bush, Donnie-Complete.pdf"
+   "intakeFile": "Bush, Donnie-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Edward D Logan",
@@ -5501,7 +5610,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-20",
-   "intakeFile": "Logan, Edward-Complete.pdf"
+   "intakeFile": "Logan, Edward-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Erick Slater",
@@ -5544,7 +5654,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-20",
-   "intakeFile": "Slater, Erick-Complete.pdf"
+   "intakeFile": "Slater, Erick-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Eugene Jamar Archie",
@@ -5587,7 +5698,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Archie, Eugene-Complete.pdf"
+   "intakeFile": "Archie, Eugene-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Gary Davis",
@@ -5630,7 +5742,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Davis, Gary-Complete.pdf"
+   "intakeFile": "Davis, Gary-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Glenn Jose Vivenes Villahermosa",
@@ -5641,7 +5754,7 @@
    "cohortDates": "12 Month 9.1.2026 to 8.31.2027",
    "start": "2026-09-01",
    "end": "2027-08-31",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Sr. Operator to Crew Leader",
    "trainings": {
@@ -5669,7 +5782,8 @@
    "inHSIReport": true,
    "period": "Sep 2026 - Aug 2027",
    "lastSeen": "2026-11-03",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Gregory Partlow",
@@ -5712,7 +5826,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-20",
-   "intakeFile": "Partlow, Gregory-Complete.pdf"
+   "intakeFile": "Partlow, Gregory-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Hendrick Eugene Griffin",
@@ -5755,7 +5870,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Griffin, Hendrick-Complete.pdf"
+   "intakeFile": "Griffin, Hendrick-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jacques Marquis Brown",
@@ -5798,7 +5914,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Brown, Jacques-Complete.pdf"
+   "intakeFile": "Brown, Jacques-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jasmine Hairston",
@@ -5841,7 +5958,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-06",
-   "intakeFile": "Hairston, Jasmine-Complete.pdf"
+   "intakeFile": "Hairston, Jasmine-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Javario Rashad Sharp",
@@ -5884,7 +6002,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-20",
-   "intakeFile": "Sharp, Javario-Complete.pdf"
+   "intakeFile": "Sharp, Javario-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Jayvon Harris",
@@ -5900,7 +6019,8 @@
    "cohort": "Tech I to Tech II",
    "trainings": {},
    "inHSIReport": false,
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "John W Fields",
@@ -5943,7 +6063,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-15",
-   "intakeFile": "Fields, John.pdf"
+   "intakeFile": "Fields, John.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Johnnie Wayne Kyles",
@@ -5986,7 +6107,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-09-14",
-   "intakeFile": "Kyles, John W..pdf"
+   "intakeFile": "Kyles, John W..pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Joshua De Andre Pridgen",
@@ -5997,7 +6119,7 @@
    "cohortDates": "4 Month 9.1.2026 to 12.31.2026",
    "start": "2026-09-01",
    "end": "2026-12-31",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech I to Tech II",
    "trainings": {
@@ -6025,7 +6147,8 @@
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
    "lastSeen": "2026-11-24",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Kancey Lamont Bradshaw",
@@ -6068,7 +6191,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Bradshaw, Kancey-Complete.pdf"
+   "intakeFile": "Bradshaw, Kancey-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Kieren Webb",
@@ -6111,7 +6235,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Webb, Kieren-Complete.pdf"
+   "intakeFile": "Webb, Kieren-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Kimberly Yoselin Jimenez Torres",
@@ -6127,7 +6252,8 @@
    "cohort": "Tech I to Tech II",
    "trainings": {},
    "inHSIReport": false,
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Laron D Harris",
@@ -6170,7 +6296,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Harris, Laron-Complete.pdf"
+   "intakeFile": "Harris, Laron-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Marcos Felton",
@@ -6213,7 +6340,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-09",
-   "intakeFile": "Felton, Marcos-Complete.pdf"
+   "intakeFile": "Felton, Marcos-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Mykenya Cumbee",
@@ -6256,7 +6384,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Cumbee, Mykenya-Complete.pdf"
+   "intakeFile": "Cumbee, Mykenya-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Noel Valenzuela",
@@ -6267,7 +6396,7 @@
    "cohortDates": "4 Month 9.1.2026 to 12.31.2026",
    "start": "2026-09-01",
    "end": "2026-12-31",
-   "employed": true,
+   "employed": false,
    "notRecommended": false,
    "cohort": "Tech II to Tech III",
    "trainings": {
@@ -6295,7 +6424,8 @@
    "inHSIReport": true,
    "period": "Sep 2026 - Dec 2026",
    "lastSeen": "2026-10-21",
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Quantin Cunningham",
@@ -6338,7 +6468,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-09",
-   "intakeFile": "Cunningham, Quantin-Complete.pdf"
+   "intakeFile": "Cunningham, Quantin-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Raul A. Parra",
@@ -6354,7 +6485,8 @@
    "cohort": "Tech II to Tech III",
    "trainings": {},
    "inHSIReport": false,
-   "intake": false
+   "intake": false,
+   "memberStatus": "Inactive"
   },
   {
    "name": "Roy C Hopkins",
@@ -6397,7 +6529,8 @@
    "lastSeen": "2026-12-15",
    "intake": false,
    "intakeDate": "2026-10-15",
-   "intakeFile": "Hopkins, Roy.pdf"
+   "intakeFile": "Hopkins, Roy.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Tennell Owens Anderson",
@@ -6440,7 +6573,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-07",
-   "intakeFile": "Anderson, Tennell-Complete.pdf"
+   "intakeFile": "Anderson, Tennell-Complete.pdf",
+   "memberStatus": "Active"
   },
   {
    "name": "Travis Brunson",
@@ -6483,7 +6617,8 @@
    "lastSeen": "2026-12-15",
    "intake": true,
    "intakeDate": "2026-10-09",
-   "intakeFile": "Brunson, Travis-Complete.pdf"
+   "intakeFile": "Brunson, Travis-Complete.pdf",
+   "memberStatus": "Active"
   }
  ],
  "cohortReportDate": "2026-12-15"
