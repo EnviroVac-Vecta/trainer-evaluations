@@ -177,6 +177,7 @@ textarea{min-height:70px;resize:vertical}
 .st{display:inline-block;min-width:26px;text-align:center;border-radius:4px;padding:2px 4px;font-family:var(--f-mono);font-size:10.5px;white-space:nowrap}
 .st.c{background:color-mix(in srgb,var(--good) 20%,var(--surface));color:var(--fg)}
 .st.s{background:var(--brand);color:#fff}
+.sc{display:block;text-align:center;font-family:var(--f-mono);font-size:10.5px;font-weight:600;color:var(--brand);margin-top:2px}
 .st.d{background:color-mix(in srgb,var(--bad) 22%,var(--surface));color:var(--fg)}
 .st.i{box-shadow:inset 0 0 0 1px var(--warn);color:var(--warn)}
 .st.u{color:var(--muted)}
@@ -775,12 +776,22 @@ let HIST = null, SUB = new Map(), COMMENTS = new Map(); // COMMENTS: nameKey -> 
 function addSubmission(row){
   const k = nameKey(row.employee), t = FORM_TO_TRAINING[row.formId]; if(!k || !t) return;
   const m = SUB.get(k) || SUB.set(k, new Map()).get(k);
-  const cur = m.get(t) || {date:'', forms:new Set()};
+  const cur = m.get(t) || {date:'', forms:new Set(), scores:new Map()};
   cur.forms.add(row.formId); if(!cur.date || (row.date||'') > cur.date) cur.date = row.date||'';
+  // score of the newest evaluation of each form (Driver Equipment has two parts, added together)
+  const tot = parseFloat(row.total), max = parseFloat(row.max), old = cur.scores.get(row.formId);
+  if(max>0 && !isNaN(tot) && (!old || (row.date||'') >= old.date)) cur.scores.set(row.formId, {total:tot, max, date:row.date||''});
   m.set(t, cur);
 }
 const isDate = v => /^\d{1,2}\/\d{1,2}\/\d{2,4}$/.test(v||'');
 const shortD = iso => { if(!iso) return ''; const [y,m,d]=iso.slice(0,10).split('-'); return m+'/'+d; };
+// Score of the evaluations sent from this site for one training: {total, max, pct, text} or null.
+function subScore(sub){
+  if(!sub || !sub.scores || !sub.scores.size) return null;
+  let total=0, max=0; sub.scores.forEach(s=>{ total+=s.total; max+=s.max; });
+  const pct = Math.round(total/max*100), n = x => Math.round(x*10)/10;
+  return {total, max, pct, text: n(total)+' of '+n(max)+' ('+pct+'%)'};
+}
 function statusOf(p, t){
   if(t===INTAKE_COL){
     const sub = (SUB.get(nameKey(p.name))||new Map()).get(t);
@@ -795,7 +806,8 @@ function statusOf(p, t){
   if(sub){
     let note='';
     if(t==='Driver Equipment Training'){ const n=sub.forms.size; note = n<2 ? ' (part '+(sub.forms.has('driver-part-1-pickup-trailer')?'1':'2')+' of 2)' : ' (both parts)'; }
-    return {k:'s', label:'Sub '+shortD(sub.date), text:'Submitted '+fmtDate(sub.date)+note+', waiting for HSI'};
+    const sc = subScore(sub);
+    return {k:'s', label:'Sub '+shortD(sub.date), score: sc, text:'Submitted '+fmtDate(sub.date)+note+(sc?', score '+sc.text:'')+', waiting for HSI'};
   }
   if(/delinquent/i.test(v)) return {k:'d', label:'Delinq', text:'Delinquent'};
   if(!p.inHSIReport) return {k:'u', label:'?', text:'Not in the HSI training cycle report'};
@@ -946,7 +958,7 @@ function drawCohortTable(mode){
     let h = '<tr class="'+(p.notRecommended?'nr ':'')+(!p.employed?'gone':'')+'"><td class="sticky"><button type="button" class="who2" data-open="'+esc(k)+'" aria-expanded="'+open+'">'+esc(p.name)+'</button><span class="meta">'+esc([p.office,p.jobTitle].filter(Boolean).join(' · '))+'</span>'+tags+'</td>'+
       '<td>'+esc(p.cohort||'—')+'<span class="meta">'+esc(periodLabel(p))+'</span></td>'+
       '<td><div class="prog"><span class="b"><i style="width:'+Math.round(r.pct*100)+'%"></i></span><b>'+r.done+'/'+r.total+'</b></div>'+(r.sub?'<span class="meta">'+r.sub+' submitted</span>':'')+'</td>'+splitCell(r.split.self)+splitCell(r.split.host)+
-      cols.map(t=>{ if(!r.req.includes(t)) return '<td><span class="st n">·</span></td>'; const s=statusOf(p,t), dim = st.stat.size && !st.stat.has(statGroup(s.k)); return '<td'+(dim?' style="opacity:.3"':'')+'><span class="st '+s.k+'" title="'+esc((SHORT[t]||t)+': '+s.text)+'">'+esc(s.k==='c'? s.label.replace(/\/\d{2,4}$/,'') : s.label)+'</span></td>'; }).join('')+'</tr>';
+      cols.map(t=>{ if(!r.req.includes(t)) return '<td><span class="st n">·</span></td>'; const s=statusOf(p,t), dim = st.stat.size && !st.stat.has(statGroup(s.k)); return '<td'+(dim?' style="opacity:.3"':'')+'><span class="st '+s.k+'" title="'+esc((SHORT[t]||t)+': '+s.text)+'">'+esc(s.k==='c'? s.label.replace(/\/\d{2,4}$/,'') : s.label)+'</span>'+(s.score?'<span class="sc" title="'+esc(s.score.text)+'">'+s.score.pct+'%</span>':'')+'</td>'; }).join('')+'</tr>';
     if(open){
       const done=r.sts.filter(x=>x[1].k==='c'), sub=r.sts.filter(x=>x[1].k==='s'), miss=r.sts.filter(x=>!['c','s'].includes(x[1].k));
       const li = a => a.length? '<ul>'+a.map(([t,s])=>'<li>'+esc(t)+' <span class="meta" style="display:inline">'+esc(s.text)+'</span></li>').join('')+'</ul>' : '<div class="meta">None</div>';
@@ -999,6 +1011,7 @@ async function exportCohorts(mode){
   }catch(e){ showMsg(mode,'Export failed: '+e.message); }
   finally{ btn.disabled = false; btn.textContent = old; }
 }
+const logField = (x, re) => { const k = Object.keys(x).find(c=>re.test(c.trim())); return k ? x[k] : ''; };
 async function loadLog(){
   if(!CONFIG.logUrl) return;
   try{
@@ -1007,7 +1020,7 @@ async function loadLog(){
     let rows = await r.json(); rows = Array.isArray(rows)? rows : (rows.value||rows.rows||[]);
     // Excel can hand dates back as serial numbers (46309 = 2026-10-14).
     const toISO = v => { v=String(v||'').trim(); if(/^\d{4,6}(\.\d+)?$/.test(v)){ const d=new Date(Date.UTC(1899,11,30)+Math.floor(+v)*86400000); return d.toISOString().slice(0,10); } return v.slice(0,10); };
-    rows.forEach(x=>addSubmission({employee:x['Employee']||x.employee, formId:x['Form ID']||x.formId, date:toISO(x['Evaluation Date']||x.evaluationDate||x['Submitted At'])}));
+    rows.forEach(x=>addSubmission({employee:x['Employee']||x.employee, formId:x['Form ID']||x.formId, date:toISO(x['Evaluation Date']||x.evaluationDate||x['Submitted At']), total:logField(x,/^total ?score$/i), max:logField(x,/^max(imum)? ?score$/i)}));
     rows.forEach(x=>addEvalNeeds(x, toISO));
     if(!$('p-cmt').hidden) renderCommentsTab();
     ['cur','past','all','term'].forEach(m=>{ if(!$('p-'+m).hidden) drawCohortTable(m); });

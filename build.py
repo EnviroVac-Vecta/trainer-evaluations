@@ -320,7 +320,10 @@ def check_read_flows():
                 body = r.read()
                 try:
                     data = json.loads(body)
-                    n = len(data.get("value", data) if isinstance(data, dict) else data)
+                    rows = data.get("value", data) if isinstance(data, dict) else data
+                    n = len(rows)
+                    if rows and isinstance(rows[0], dict):   # column names only, to check what the site reads
+                        print(f"::notice title={name} columns::{', '.join(k for k in rows[0] if not k.startswith('@'))}")
                 except Exception:
                     n = "?"
                 print(f"::notice title={name} flow::OK (HTTP {r.status}, {n} rows)")

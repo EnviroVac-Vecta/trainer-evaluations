@@ -70,7 +70,7 @@ Copy the trigger URL into the `EVAL_LOG_URL` secret.
 - **Status** (Complete, Submitted, Incomplete): shows people with at least one shown training in a picked status and fades the other cells. Incomplete includes Delinquent and ?. Pair it with Training to see, for example, everyone still incomplete on Operator Training.
 - **Self Work** and **Host / Schedule** percentages (each person, and everyone shown, above the table): Self Work = online on their own (HAZWOPER CBT, Tech II to Tech III Post Test); Host / Schedule = everything else, including the intake form. CDL, DiSC Profile, Management and Leadership Skills for New Managers, Level Up Part Two and OSHA 30 are in neither (`NOT_SPLIT`). Only Complete counts, not Submitted. To move a training, edit `SELF_WORK` in `index.html`.
 - **Export to Excel** downloads exactly what the table shows (same filters): one row per person with every shown training's status, plus a Filters sheet listing what was applied.
-- Each training shows Complete (date), **Submitted** (an evaluation was sent from this site, waiting for HSI),
+- Each training shows Complete (date), **Submitted** (an evaluation was sent from this site, waiting for HSI; the evaluation's score shows under it as a percentage, from the log's Total Score and Max Score, with the numbers on hover, in the person's details and in Export to Excel; Driver Equipment adds both parts),
   Incomplete, Delinquent, or ? (person isn't in the HSI cohort report). Rows shaded light red: not recommended for promotion.
 - Evaluations count toward: Operator Training, Driver Equipment Training (Part 1/2), Advance Mechanics Training,
   Basic Mechanical Troubleshooting, Basic Set Up, Lancing Automation Training, 24/40 Hour Hazwoper (hands on),
