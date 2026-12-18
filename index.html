@@ -801,8 +801,8 @@ function statusOf(p, t){
     return p.intake ? {k:'c', label:'Done', text:'Intake form entered (Trainer Tracker)'} : {k:'i', label:'Inc', text:'No intake form yet'};
   }
   const v = (p.trainings||{})[t] || '';
-  if(isDate(v)) return {k:'c', label:v, text:'Complete '+v};
   const sub = (SUB.get(nameKey(p.name))||new Map()).get(t);
+  if(isDate(v)){ const sc = subScore(sub); return {k:'c', label:v, score: sc, text:'Complete '+v+(sc?', evaluation score '+sc.text+' (sent from this site '+fmtDate(sub.date)+')':'')}; }
   if(sub){
     let note='';
     if(t==='Driver Equipment Training'){ const n=sub.forms.size; note = n<2 ? ' (part '+(sub.forms.has('driver-part-1-pickup-trailer')?'1':'2')+' of 2)' : ' (both parts)'; }
